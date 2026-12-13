@@ -1,10 +1,10 @@
 """Check whether the pinned version of each third party action is inside an advisory's range.
 
-The OSV API returns nothing for a GitHub Actions query that has a version, or one
-by package URL, even when the advisory says every version below the fix is affected
-(tried 13 Dec 2026 with tj-actions/changed-files 40.0.0 against GHSA-mcph-m25j-8j63,
-fixed in 41). So the version check has to be done here: get the advisory records,
-then compare the pinned version with their ranges.
+The OSV API returns nothing for a GitHub Actions query by package URL, and a query
+with a version works only when the advisory lists the affected versions. An advisory
+that only gives a range gets no match (tried 14 Dec 2026 with tj-actions/changed-files
+40.0.0 against GHSA-mcph-m25j-8j63, fixed in 41). So the version check is done here:
+get the advisory records, then compare the pinned version with their ranges.
 
 Pinned versions:
   full tag (v1.2.3)      compared as is

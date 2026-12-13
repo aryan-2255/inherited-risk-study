@@ -131,7 +131,7 @@ The BEAR plan links the data in [GUAC](https://github.com/guacsec/guac). I loade
 GUAC stores the actions and the edges correctly, but it adds nothing to them:
 
 - **No Scorecards or source links.** GUAC gets both from deps.dev, and deps.dev does not cover GitHub Actions. In this study the actions' Scorecards came straight from the Scorecard API by repo.
-- **No advisories, even where they exist.** For GitHub Actions, the OSV API answers only a query by ecosystem and name with no version. Take `tj-actions/changed-files`, which has GHSA-mcph-m25j-8j63, affected below 41: asked by name it returns the advisory, but asked for version 40.0.0 or v35, or by package URL (`pkg:github/...`, with or without a version), it returns nothing. GUAC asks OSV by package URL, so every action comes out as "no vulnerability".
+- **No advisories, even where they exist.** GUAC asks OSV by package URL (`pkg:github/...`), and for GitHub Actions that query returns nothing, with or without a version, so every action comes out as "no vulnerability". A query by ecosystem, name and version works only when the advisory lists the affected versions: it returns GHSA-5xjx-3w67-w9x9 for `pypa/gh-action-pypi-publish` 1.14.2, but nothing for `tj-actions/changed-files` 40.0.0 or v35, whose advisory GHSA-mcph-m25j-8j63 only gives a range (affected below 41). Asked by name alone, OSV returns the advisories for both. (Corrected 14 Dec 2026: an earlier version of this section said a version query never works for actions.)
 
 So in a GUAC based pipeline, actions would look clean and unscored. They need their own path: Scorecard by repo, and advisory ranges checked by the pipeline.
 
