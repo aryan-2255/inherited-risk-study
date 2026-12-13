@@ -1,0 +1,153 @@
+# Inherited supply chain risk: a small pilot
+
+A first try at the BEAR question: do projects with good OpenSSF Scorecard scores still inherit risk from the things they depend on?
+
+I took 40 popular packages (20 from PyPI, 20 from npm), found everything they pull in, and looked up each of those with public data. I looked at two ways risk comes in:
+
+- **Package dependencies**: the full runtime dependency graph of the newest release.
+- **GitHub Actions**: the third party actions in the project's own workflows. These run with the project's token and secrets, so they are a dependency too, even though they never ship to users.
+
+Data collected 13 Dec 2026.
+
+## Data sources
+
+| What | Source |
+|---|---|
+| Dependency graph and each dependency's source repo | [deps.dev API](https://docs.deps.dev/api/v3/) |
+| Scorecard result for every repo | [Scorecard API](https://api.securityscorecards.dev), the latest published result |
+| Known advisories | [OSV API](https://osv.dev), by exact package version |
+| Actions used in workflows | [Syft](https://github.com/anchore/syft) with its GitHub Actions cataloger, plus the raw `uses:` lines |
+
+"Well scored" means a Scorecard score of 7.0 or more. "Weak" means less than 4.0. Both can be changed when running the analysis.
+
+## Results
+
+18 of the 40 packages are well scored. The numbers below are about those 18.
+
+| | Package dependencies | Third party actions |
+|---|---|---|
+| Have at least one weak one | 61% | 44% |
+| Have at least one with a known advisory | 0% | 44% |
+| Have at least one with no Scorecard data | 72% | |
+| Use any third party action at all | | 94% |
+
+What I take from this:
+
+1. **A good score does not stop risk coming in.** 61% of the well scored packages depend on at least one weak package, and 44% run at least one weak action in CI.
+2. **No known advisories in dependencies is expected here.** deps.dev resolves every release with today's newest matching dependencies, so it shows what a fresh install gets, not what people really run. The committed lockfiles tell a very different story (see [What projects really install](#what-projects-really-install)).
+3. **The action advisories need care.** OSV is asked about the action by name, so the 44% counts any advisory ever filed for that action, not only ones that affect the pinned version.
+4. **Pinning is not the same as safe.** 755 of 855 `uses:` lines are pinned to a full commit SHA, and 7 (package, action) pairs still pin a weak action. Pinning stops the action from changing under you. It does not make the action itself better maintained.
+5. **Missing data is a real problem.** 72% of the well scored packages have at least one dependency with no Scorecard result. The results that do exist range from 2022-08-15 to 2026-12-12.
+
+### Which Scorecard checks fail most often
+
+Among the dependencies of the well scored packages, the checks that score 0 to 4 most often are CII-Best-Practices (96%), Branch-Protection (90%), Fuzzing (79%) and SAST (69%). Many of these dependencies are tiny single purpose packages, where some of these checks fit poorly. The full table is in [results/summary.md](results/summary.md).
+
+### Shared weak points
+
+The same few weak packages show up under several well scored projects. The most shared one is used by 4 of the 18. Most of them are small terminal and string helpers from the npm ecosystem (for example colour and width helpers used by CLI tools). For actions, `pre-commit/action` is used by 4 of the 18.
+
+### What a weak action can reach
+
+13 jobs in the well scored projects run a weak third party action. 5 of those jobs have write permissions, 2 read repository secrets, and 2 have no `permissions` block, so they get the repository's default token permissions. 2 of the jobs with write permissions run on `pull_request_target`, so they also run for pull requests from forks. That is normal for labeling and backport bots and is not a vulnerability by itself, but it is where a compromised action would do the most harm. [results/weak_action_jobs.csv](results/weak_action_jobs.csv) lists the jobs without project names, workflow names or secret names.
+
+### A version comment that does not match its pin
+
+Syft takes an action's version from the comment next to a SHA pin (`uses: owner/action@<sha> # v1.2.3`). I checked 670 such comments against the real tags. One does not match: in pytest's `stale.yml`, the comment says `actions/stale` v10.1.0, but the pinned commit is v11.0.0. So the SBOM, and any vulnerability lookup based on it, gets the wrong version. It is only one in 670, but it shows that a tool which trusts the comment can be wrong without any warning.
+
+## Checking the method
+
+Before trusting the numbers above, I tested the parts of the method most likely to be wrong.
+
+### How much do the thresholds matter?
+
+Share of well scored packages with at least one weak dependency / weak action, for different cut-offs ([results/deeper.md](results/deeper.md)):
+
+| Well scored at | weak < 3 | weak < 4 | weak < 5 |
+|---|---|---|---|
+| >= 6 (30 packages) | 50% / 13% | 67% / 50% | 77% / 90% |
+| >= 7 (18 packages) | 56% / 6% | 61% / 44% | 72% / 94% |
+| >= 8 (4 packages) | 75% / 25% | 75% / 50% | 100% / 75% |
+
+The package answer is stable: somewhere between half and three quarters, whatever the cut-off. The action answer is not. It goes from 6% to 94% when "weak" moves from 3 to 5, because most third party actions score between 3 and 5. Any headline number about actions needs its threshold next to it.
+
+### Direct or indirect?
+
+Among the dependencies of the well scored packages, 14% of direct ones are weak, and 33% of indirect ones. For 3 of the 11 packages that have a weak dependency, all of the weak ones are indirect. Looking only at what a project lists in its own manifest would miss them.
+
+### deps.dev resolves old releases with today's dependencies
+
+I asked deps.dev for the graph of flask 3.0.3, released in April 2024. It lists click 8.5.1, released in November 2026. So deps.dev cannot answer "what did people install a year ago". For that you need a lockfile.
+
+### What projects really install
+
+23 of the 39 projects commit a lockfile at the root of their repo. That is what their own CI and contributors install, with exact versions. I scanned each one with osv-scanner, and checked 3 random hits against the OSV API by hand ([results/lockfiles.md](results/lockfiles.md)):
+
+- 20 of 23 lockfiles contain at least one package with a known advisory, and 17 of 23 one with CVSS 7.0 or more.
+- 661 distinct advisories across all of them.
+- 18 of the lockfiles were changed in the last month, and 15 of those still have an advisory. Updating often is not the same as being clean.
+
+These lockfiles include development tools, so many of these advisories never reach users of the package. They do reach the project's own build machines, which is the same place the GitHub Actions run. Results are reported as totals only, without project names.
+
+### Does deps.dev match a real install?
+
+I installed 4 packages into empty folders (no install scripts, prebuilt wheels only), read them back with Syft, and compared with deps.dev ([results/crosscheck.md](results/crosscheck.md)):
+
+| Package | deps.dev | Installed | Same name and version |
+|---|---|---|---|
+| flask 3.1.3 | 6 | 6 | 6 |
+| requests 2.34.2 | 4 | 4 | 3 (the fourth is `idna` 3.22.0 vs 3.22, the same version written two ways) |
+| express 5.3.0 | 67 | 64 | 63 |
+| axios 1.22.0 | 28 | 25 | 24 |
+
+The npm gap has one cause. The maintainer of `get-intrinsic` keeps its `latest` tag on 1.3.0, although 1.3.1 exists. npm installs the `latest` version when it fits the range, so users get 1.3.0. deps.dev picks the highest version, 1.3.1, and with it 3 extra packages that nobody actually installs. It is a small difference, but it means a deps.dev graph can count packages that are not there.
+
+### Missing and old Scorecard data
+
+131 of the 595 dependency repos have no published Scorecard result. I ran the Scorecard CLI myself on a sample of them, on the 5 repos whose published result is from 2022, and on 5 recent ones as a control ([results/fresh_scores.md](results/fresh_scores.md)):
+
+- **Missing ones are not worse.** Of the 9 missing repos that could be scanned, 2 score below 4, 4 between 4 and 7, and 3 at 7 or more. Among the repos that do have a result, it is 39%, 46% and 16%. 4 of the 9 were created in 2024 or later, and most of the others are small repos with few stars, the kind the weekly Scorecard run tends not to cover. 9 is a small sample, but it does not look like missing data hides a pile of weak packages.
+- **Some "missing" data is a wrong link.** The tenth repo in the sample, `github.com/sponsors/julian`, is a GitHub Sponsors page, not a repo. deps.dev gives it as the source of `rpds-py`, and `github.com/sponsors/gaborbernat` as the source of `virtualenv`. Both packages list the right repo under `Source` on PyPI, but deps.dev took the `Funding` link instead.
+- **Old results drift.** The 2022 results moved by up to 3 points, and 2 of the 5 crossed the weak line. The recent ones moved by 1.1 points at most. Results more than a year old should be refreshed or flagged, not used as they are.
+
+## Thoughts on the open design questions
+
+- **Thresholds**: 7 and 4 are a starting point, and `analyze.py` takes them as arguments. The test above shows the package answer barely moves but the action answer swings from 6% to 94%, so I would report actions with a range of thresholds, not one number.
+- **Missing data**: a dependency with no Scorecard result is counted separately, not as weak or safe. The fresh scans suggest the missing ones look like the rest, so leaving them out probably does not bias the answer much. Two fixes are worth making first: refresh results older than a year, and check that a source repo is really a repo before treating it as missing.
+- **Dependency depth**: indirect dependencies are weak twice as often as direct ones (33% vs 14%), so stopping at the first level would undercount. Depth should be reported, not cut off.
+- **Sampling**: 40 well known packages is not a random sample. A next step is to sample by OpenSSF Criticality Score.
+- **Reporting without shaming**: the tables name repositories because all of this data is already public. A low Scorecard score is not a judgment of the people maintaining a package, and many low scores come from checks that do not fit very small packages. A real report should lead with patterns and keep named lists in the appendix.
+
+## Limits
+
+- Only PyPI and npm. Only runtime dependencies. Only the newest release of each package.
+- Scorecard results come from the public API. Only 20 repos were scanned fresh, as a check.
+- One package (httpx) has no source repo on deps.dev. For 4 packages deps.dev had not resolved the newest release yet, so the newest release it had was used instead (the dataset records which).
+- Only public advisories from OSV are used. Nothing here is a new vulnerability.
+
+## Run it yourself
+
+You need [uv](https://docs.astral.sh/uv/), [Syft](https://github.com/anchore/syft), and the [GitHub CLI](https://cli.github.com) logged in. The extra checks also use [osv-scanner](https://github.com/google/osv-scanner), the [Scorecard CLI](https://github.com/ossf/scorecard) and npm.
+
+```sh
+uv sync
+uv run scripts/collect.py           # writes data/dataset.json, caches every API answer in data/raw
+uv run scripts/analyze.py 7 4       # main tables (well scored threshold, weak threshold)
+uv run scripts/deeper.py            # thresholds and depth
+uv run scripts/lockfiles.py         # committed lockfiles, needs osv-scanner
+uv run scripts/crosscheck_syft.py   # deps.dev against a real install, needs npm
+GITHUB_AUTH_TOKEN=$(gh auth token) uv run scripts/fresh_scores.py   # needs the scorecard CLI
+```
+
+`data/raw` holds every API answer from the run above, so `analyze.py` gives the same tables without going online.
+
+## Layout
+
+| Path | What it holds |
+|---|---|
+| `roots.csv` | The 40 packages |
+| `scripts/collect.py` | Collects dependencies, Scorecard, OSV and workflow data |
+| `scripts/analyze.py` | Turns the dataset into the main tables |
+| `scripts/deeper.py`, `lockfiles.py`, `crosscheck_syft.py`, `fresh_scores.py` | The checks in "Checking the method" |
+| `data/` | The dataset and the cached API answers |
+| `results/` | `summary.md`, per-package numbers, the weak action jobs, and one file per check |

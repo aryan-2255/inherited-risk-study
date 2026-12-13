@@ -1,0 +1,14 @@
+action,write_permissions,secrets_in_job,pull_request_target,no_permissions_block
+actions-ecosystem/action-remove-labels,True,0,True,False
+andymckay/labeler,True,0,False,False
+dorny/paths-filter,False,0,False,False
+dorny/paths-filter,False,0,False,True
+nick-fields/retry,False,0,False,False
+nick-fields/retry,False,0,False,True
+pre-commit/action,False,0,False,False
+pre-commit/action,False,0,False,False
+pre-commit/action,False,0,False,False
+pre-commit/action,False,0,False,False
+stefanzweifel/git-auto-commit-action,True,1,False,False
+stefanzweifel/git-auto-commit-action,True,1,False,False
+tibdex/backport,True,0,True,False
