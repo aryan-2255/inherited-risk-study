@@ -107,8 +107,14 @@ The npm gap has one cause. The maintainer of `get-intrinsic` keeps its `latest` 
 131 of the 595 dependency repos have no published Scorecard result. I ran the Scorecard CLI myself on a sample of them, on the 5 repos whose published result is from 2022, and on 5 recent ones as a control ([results/fresh_scores.md](results/fresh_scores.md)):
 
 - **Missing ones are not worse.** Of the 9 missing repos that could be scanned, 2 score below 4, 4 between 4 and 7, and 3 at 7 or more. Among the repos that do have a result, it is 39%, 46% and 16%. 4 of the 9 were created in 2024 or later, and most of the others are small repos with few stars, the kind the weekly Scorecard run tends not to cover. 9 is a small sample, but it does not look like missing data hides a pile of weak packages.
-- **Some "missing" data is a wrong link.** The tenth repo in the sample, `github.com/sponsors/julian`, is a GitHub Sponsors page, not a repo. deps.dev gives it as the source of `rpds-py`, and `github.com/sponsors/gaborbernat` as the source of `virtualenv`. Both packages list the right repo under `Source` on PyPI, but deps.dev took the `Funding` link instead.
+- **Some "missing" data is a wrong link.** The tenth repo in the sample, `github.com/sponsors/julian`, is a GitHub Sponsors page, not a repo. deps.dev gives it as the source of `rpds-py`, and `github.com/sponsors/gaborbernat` as the source of `virtualenv`. Both packages list the right repo under `Source` on PyPI, but deps.dev took the `Funding` link instead. The same problem is already reported for another package in [deps.dev#220](https://github.com/google/deps.dev/issues/220).
 - **Old results drift.** The 2022 results moved by up to 3 points, and 2 of the 5 crossed the weak line. The recent ones moved by 1.1 points at most. Results more than a year old should be refreshed or flagged, not used as they are.
+
+## deps.dev is stopping new dependency graphs
+
+deps.dev [announced](https://github.com/google/deps.dev/issues/427) that from 14 Dec 2026 it stops computing dependency graphs for newly published versions on npm, PyPI, Cargo and Maven. Existing graphs stay on the API until 20 May 2027. Their reason is the same thing the checks above show: one precomputed graph often does not match what people really install.
+
+So this method only works for releases published before 14 Dec 2026. For anything newer, the graph has to be resolved by the study itself. Two ways already tried here: install into an empty folder and read it back with Syft (`crosscheck_syft.py`), and scan committed lockfiles with osv-scanner (`lockfiles.py`). I think a BEAR pipeline should be built on those rather than on a precomputed graph.
 
 ## Thoughts on the open design questions
 
