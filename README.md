@@ -33,10 +33,10 @@ Data collected 13 Dec 2026.
 
 What I take from this:
 
-1. **A good score does not stop risk coming in.** 61% of the well scored packages depend on at least one weak package, and 44% run at least one weak action in CI.
+1. **A good score does not stop risk coming in, but this sample cannot say more than that.** 61% of the well scored packages (11 of 18, 95% interval 39% to 80%) depend on at least one weak package, and 44% run at least one weak action in CI. The 18 packages that score below 7 look about the same (72%; 28% of their scored dependencies are weak, against 33% for the well scored ones). The share mostly follows the size of the graph: 22 of the 24 packages with 10 or more dependencies have a weak one, against 3 of the 15 smaller ones, and that is also why all 8 well scored npm packages do and only 3 of 10 PyPI ones.
 2. **No known advisories in dependencies is expected here.** deps.dev resolves every release with today's newest matching dependencies, so it shows what a fresh install gets, not what people really run. The committed lockfiles tell a very different story (see [What projects really install](#what-projects-really-install)).
 3. **The action advisories need care.** OSV is asked about the action by name, so the 50% counts any advisory ever filed for that action. When the pinned version is checked against each advisory's range, it is 2 of 18 (see [GitHub Actions in GUAC and OSV](#github-actions-in-guac-and-osv)).
-4. **Pinning is not the same as safe.** 755 of 855 `uses:` lines are pinned to a full commit SHA, and 7 (package, action) pairs still pin a weak action. Pinning stops the action from changing under you. It does not make the action itself better maintained.
+4. **Pinning is not the same as safe.** 755 of 855 `uses:` lines are pinned to a full commit SHA, and 8 (package, action) pairs still pin a weak action. Pinning stops the action from changing under you. It does not make the action itself better maintained.
 5. **Missing data is a real problem.** 72% of the well scored packages have at least one dependency with no Scorecard result. The results that do exist range from 2022-08-15 to 2026-12-12.
 
 ### Which Scorecard checks fail most often
@@ -65,7 +65,7 @@ Share of well scored packages with at least one weak dependency / weak action, f
 
 | Well scored at | weak < 3 | weak < 4 | weak < 5 |
 |---|---|---|---|
-| >= 6 (30 packages) | 50% / 13% | 67% / 50% | 77% / 90% |
+| >= 6 (32 packages) | 53% / 12% | 69% / 50% | 78% / 91% |
 | >= 7 (18 packages) | 56% / 6% | 61% / 44% | 72% / 94% |
 | >= 8 (4 packages) | 75% / 25% | 75% / 50% | 100% / 75% |
 
@@ -73,7 +73,7 @@ The package answer is stable: somewhere between half and three quarters, whateve
 
 ### Direct or indirect?
 
-Among the dependencies of the well scored packages, 14% of direct ones are weak, and 33% of indirect ones. For 3 of the 11 packages that have a weak dependency, all of the weak ones are indirect. Looking only at what a project lists in its own manifest would miss them.
+Among the dependencies of the well scored packages, 15% of direct ones are weak, and 34% of indirect ones. For 2 of the 11 packages that have a weak dependency, all of the weak ones are indirect. Looking only at what a project lists in its own manifest would miss them.
 
 ### deps.dev resolves old releases with today's dependencies
 
@@ -104,11 +104,13 @@ The npm gap has one cause. The maintainer of `get-intrinsic` keeps its `latest` 
 
 ### Missing and old Scorecard data
 
-131 of the 595 dependency repos have no published Scorecard result. I ran the Scorecard CLI myself on a sample of them, on the 5 repos whose published result is from 2022, and on 5 recent ones as a control ([results/fresh_scores.md](results/fresh_scores.md)):
+114 of the 595 dependency repos have no published Scorecard result (131 before the name fix below). I ran the Scorecard CLI myself on a sample of them, on the 5 repos whose published result looked like it was from 2022, and on 5 recent ones as a control ([results/fresh_scores.md](results/fresh_scores.md)). The sample was drawn before the name fix, so 2 of its 9 "missing" repos (`BridgeAR/safe-stable-stringify`, `ChALkeR/safer-buffer`) do have a published result:
 
 - **Missing ones are not worse.** Of the 9 missing repos that could be scanned, 2 score below 4, 4 between 4 and 7, and 3 at 7 or more. Among the repos that do have a result, it is 39%, 46% and 16%. 4 of the 9 were created in 2024 or later, and most of the others are small repos with few stars, the kind the weekly Scorecard run tends not to cover. 9 is a small sample, but it does not look like missing data hides a pile of weak packages.
 - **Some "missing" data is a wrong link.** The tenth repo in the sample, `github.com/sponsors/julian`, is a GitHub Sponsors page, not a repo. deps.dev gives it as the source of `rpds-py`, and `github.com/sponsors/gaborbernat` as the source of `virtualenv`. Both packages list the right repo under `Source` on PyPI, but deps.dev took the `Funding` link instead. The same problem is already reported for another package in [deps.dev#220](https://github.com/google/deps.dev/issues/220).
-- **Old results drift.** The 2022 results moved by up to 3 points, and 2 of the 5 crossed the weak line. The recent ones moved by 1.1 points at most. Results more than a year old should be refreshed or flagged, not used as they are.
+- **Old results were mostly a name problem, not drift.** An earlier version of this README said the 2022 results moved by up to 3 points when rescanned. For 4 of those 5 repos a current result exists under another spelling of the name, and the fresh scans are within a point of it (for example `microsoft/tslib` gives 5.5 from 2022, `Microsoft/tslib` gives 8.1 from 30 Nov 2026, the fresh scan 8.5). Only `glyph/automat` has nothing newer than 2022. The recent ones moved by 1.1 points at most. Results more than a year old should still be flagged, but first the name has to be right.
+
+**Correction, 14 Dec 2026.** deps.dev gives repo ids in lowercase, and the first collection asked the Scorecard API with them. The API is case sensitive and returns an old result, or none, for the wrong spelling. `scripts/fix_scorecard_case.py` now asks for each repo as written in lowercase, as deps.dev or the workflow file spells it, and as GitHub names it today, and keeps the newest result; `collect.py` does the same. That changed 32 of 772 results: coverage went from 882 (72%) to 929 (76%) of dependency edges, and the headline numbers did not change. A few spellings are still missed (`Microsoft/tslib` is one), so a full study should keep the name the Scorecard project itself uses.
 
 ## deps.dev is stopping new dependency graphs
 
@@ -188,5 +190,6 @@ uv run scripts/guac_actions.py      # actions through GUAC, needs Docker
 | `scripts/analyze.py` | Turns the dataset into the main tables |
 | `scripts/deeper.py`, `lockfiles.py`, `crosscheck_syft.py`, `fresh_scores.py` | The checks in "Checking the method" |
 | `scripts/action_versions.py`, `guac_actions.py` | The checks in "GitHub Actions in GUAC and OSV" |
+| `scripts/fix_scorecard_case.py` | Redoes the Scorecard lookups with each repo's real name (see the correction under "Missing and old Scorecard data") |
 | `data/` | The dataset and the cached API answers |
 | `results/` | `summary.md`, per-package numbers, the weak action jobs, and one file per check |

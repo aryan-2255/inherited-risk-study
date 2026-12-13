@@ -8,7 +8,7 @@ Roots: 40 packages, 39 with a GitHub source repo, 18 well scored.
 
 - Dependency edges (root to package version): 1219
 - Mapped to a GitHub repo by deps.dev: 1213 (100%)
-- With a Scorecard result: 882 (72%)
+- With a Scorecard result: 929 (76%)
 - Scorecard result dates: oldest 2022-08-15, median 2026-11-30, newest 2026-12-12
 
 ## Question 2: do well scored projects inherit risk?
@@ -28,24 +28,24 @@ Share of repos where the check scores 0 to 4, among repos where the check applie
 
 | Check | Package dependency repos | Action repos |
 |---|---|---|
-| CII-Best-Practices | 96% of 258 | 100% of 47 |
-| Branch-Protection | 90% of 179 | 59% of 29 |
-| Fuzzing | 79% of 257 | 100% of 47 |
-| SAST | 69% of 252 | 40% of 45 |
-| Pinned-Dependencies | 63% of 230 | 60% of 47 |
+| CII-Best-Practices | 96% of 268 | 100% of 52 |
+| Branch-Protection | 90% of 187 | 59% of 32 |
+| Fuzzing | 79% of 267 | 100% of 52 |
+| SAST | 70% of 262 | 43% of 49 |
+| Pinned-Dependencies | 63% of 236 | 58% of 52 |
 | Signed-Releases | 62% of 40 | 0% of 1 |
-| Code-Review | 62% of 256 | 30% of 46 |
-| Token-Permissions | 55% of 229 | 64% of 47 |
-| Maintained | 49% of 258 | 45% of 47 |
-| Security-Policy | 37% of 258 | 40% of 47 |
-| CI-Tests | 27% of 33 | 0% of 3 |
-| Vulnerabilities | 22% of 36 | 33% of 3 |
-| Dependency-Update-Tool | 8% of 36 | 0% of 3 |
-| Binary-Artifacts | 1% of 258 | 0% of 47 |
-| License | 1% of 258 | 0% of 47 |
-| Contributors | 0% of 33 | 0% of 3 |
-| Dangerous-Workflow | 0% of 229 | 0% of 47 |
-| Packaging | 0% of 68 | 0% of 8 |
+| Code-Review | 62% of 266 | 33% of 51 |
+| Token-Permissions | 56% of 235 | 67% of 52 |
+| Maintained | 49% of 268 | 42% of 52 |
+| Security-Policy | 38% of 268 | 44% of 52 |
+| CI-Tests | 26% of 34 | 0% of 3 |
+| Vulnerabilities | 24% of 37 | 33% of 3 |
+| Dependency-Update-Tool | 8% of 37 | 0% of 3 |
+| License | 1% of 268 | 0% of 52 |
+| Binary-Artifacts | 1% of 268 | 0% of 52 |
+| Contributors | 0% of 34 | 0% of 3 |
+| Dangerous-Workflow | 0% of 235 | 0% of 52 |
+| Packaging | 0% of 70 | 0% of 8 |
 
 ## Question 3: shared weak points
 
@@ -67,6 +67,7 @@ Share of repos where the check scores 0 to 4, among repos where the check applie
 | github.com/pre-commit/action | 4 | 3.6 |
 | github.com/dorny/paths-filter | 2 | 3.5 |
 | github.com/actions-ecosystem/action-remove-labels | 1 | 2.9 |
+| github.com/andremiras/coveralls-python-action | 1 | 3 |
 | github.com/andymckay/labeler | 1 | 3.2 |
 | github.com/nick-fields/retry | 1 | 3.8 |
 | github.com/stefanzweifel/git-auto-commit-action | 1 | 3.9 |
@@ -76,7 +77,7 @@ Share of repos where the check scores 0 to 4, among repos where the check applie
 
 - `uses:` lines pinned to a full commit SHA: 755 of 855
 - Roots with Pinned-Dependencies = 10: 4 of 18
-- SHA pinned uses of a weak third party action: 7 (root, action) pairs. Pinning stops the action from changing under you. It does not make a weak action safer.
+- SHA pinned uses of a weak third party action: 8 (root, action) pairs. Pinning stops the action from changing under you. It does not make a weak action safer.
 
 ## Version comments next to SHA pins
 
@@ -88,5 +89,5 @@ Checked 670 SHA pinned lines whose comment names an exact version (`# v1.2.3`). 
 
 ## What weak actions can reach
 
-Jobs that run a weak third party action: 13. With write permissions: 5. With repo secrets: 2. No permissions block (token gets the repo default): 2.
+Jobs that run a weak third party action: 15. With write permissions: 5. With repo secrets: 2. No permissions block (token gets the repo default): 2.
 

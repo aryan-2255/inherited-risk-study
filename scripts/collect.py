@@ -14,6 +14,7 @@ Every HTTP answer is cached under data/raw so a rerun gives the same result.
 import concurrent.futures as cf
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -87,9 +88,45 @@ def source_repo(system, name, version):
 
 # Scorecard -----------------------------------------------------------------
 
+def canonical_repo(repo):
+    """The repository's current full name on GitHub (it also follows renames)."""
+    owner_name = repo.removeprefix("github.com/")
+    headers = {"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}"} if os.environ.get("GITHUB_TOKEN") else {}
+
+    def fetch():
+        r = S.get(f"https://api.github.com/repos/{owner_name}", headers=headers, timeout=30)
+        return r.json().get("full_name") if r.status_code == 200 else None
+
+    full = cached("ghrepo", repo, fetch)["data"]
+    return f"github.com/{full}" if full else repo
+
+
+# Repo ids as deps.dev or a workflow file wrote them, before lowercasing.
+ORIGINAL_CASE = {}
+
+
 def scorecard(repo):
-    return cached("scorecard", repo, lambda: get_json(
-        f"https://api.securityscorecards.dev/projects/{repo}"))["data"]
+    """deps.dev gives lowercase repo ids, but the Scorecard API is case sensitive:
+    github.com/microsoft/tslib returns an old 2022 result while
+    github.com/Microsoft/tslib returns the current one. The name Scorecard uses is
+    not always GitHub's current name either, so ask for every spelling we have
+    (lowercase, as deps.dev or the workflow wrote it, and GitHub's current name)
+    and keep the newest result."""
+    names = {repo, ORIGINAL_CASE.get(repo, repo), canonical_repo(repo)}
+    results = [cached("scorecard", n, lambda n=n: get_json(
+        f"https://api.securityscorecards.dev/projects/{n}"))["data"] for n in sorted(names)]
+    results = [r for r in results if r]
+    return max(results, key=lambda r: r.get("date", "")) if results else None
+
+
+def load_original_case():
+    """Fill ORIGINAL_CASE from the cached deps.dev version records."""
+    for f in (RAW / "ddver").glob("*.json"):
+        d = json.loads(f.read_text()).get("data") or {}
+        for p in d.get("relatedProjects", []):
+            pid = p["projectKey"]["id"]
+            if p.get("relationType") == "SOURCE_REPO" and pid.startswith("github.com/"):
+                ORIGINAL_CASE.setdefault(pid.lower(), pid)
 
 
 # OSV -----------------------------------------------------------------------
@@ -244,6 +281,11 @@ def main():
         })
 
     # Scorecard for every repo we saw, including action repos
+    load_original_case()
+    for r in out["roots"]:
+        for a, _ in r["actions"]:
+            spelled = "github.com/" + "/".join(a.split("/")[:2])
+            ORIGINAL_CASE.setdefault(spelled.lower(), spelled)
     repos = {r["repo"] for r in out["roots"] if r["repo"]}
     repos |= {d["repo"] for r in out["roots"] for d in r["deps"] if d["repo"]}
     action_repos = {("github.com/" + "/".join(a.split("/")[:2])).lower()
