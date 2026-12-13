@@ -26,6 +26,8 @@ WELL = float(sys.argv[1]) if len(sys.argv) > 1 else 7.0
 WEAK = float(sys.argv[2]) if len(sys.argv) > 2 else 4.0
 ECO = {"pypi": "PyPI", "npm": "npm"}
 SC = D["scorecards"]
+# OSV keys keep the owner's case (SonarSource/...), action repos here are lower case
+OSV_ACT = {k.lower(): v for k, v in D["osv_actions"].items()}
 
 
 def score(repo):
@@ -79,7 +81,7 @@ for r in well:
     acts = sorted({a for a, _ in r["actions"]})
     third = sorted({action_repo(a) for a in acts if not a.lower().startswith(("actions/", "github/"))})
     weak_act = [a for a in third if score(a) is not None and score(a) < WEAK]
-    adv_act = [a for a in third if D["osv_actions"].get(a.removeprefix("github.com/"))]
+    adv_act = [a for a in third if OSV_ACT.get(a.removeprefix("github.com/"))]
     uses = [u for u in r.get("uses_lines", [])]
     tag_pinned = [u for u in uses if not is_sha(u["uses"].split("@", 1)[1])]
     rows.append({

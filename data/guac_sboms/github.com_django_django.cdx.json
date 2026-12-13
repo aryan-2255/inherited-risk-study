@@ -1,0 +1,651 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:583c12a2-d7e4-43bc-9824-6d1eaeb5b25f",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T19:55:21+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:github/django/django",
+   "type": "application",
+   "name": "github.com/django/django",
+   "purl": "pkg:github/django/django"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:github/actions/cache@v6",
+   "type": "library",
+   "name": "actions/cache",
+   "version": "v6",
+   "cpe": "cpe:2.3:a:actions\\/cache:actions\\/cache:v6:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/cache@v6",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/benchmark.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/checkout@v7",
+   "type": "library",
+   "name": "actions/checkout",
+   "version": "v7",
+   "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v7:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/checkout@v7",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/benchmark.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/download-artifact@v8",
+   "type": "library",
+   "name": "actions/download-artifact",
+   "version": "v8",
+   "cpe": "cpe:2.3:a:actions\\/download-artifact:actions\\/download-artifact:v8:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/download-artifact@v8",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download-artifact:actions\\/download_artifact:v8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download_artifact:actions\\/download-artifact:v8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download_artifact:actions\\/download_artifact:v8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download:actions\\/download-artifact:v8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download:actions\\/download_artifact:v8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/coverage_comment.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/github-script@v9",
+   "type": "library",
+   "name": "actions/github-script",
+   "version": "v9",
+   "cpe": "cpe:2.3:a:actions\\/github-script:actions\\/github-script:v9:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/github-script@v9",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github-script:actions\\/github_script:v9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github_script:actions\\/github-script:v9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github_script:actions\\/github_script:v9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github:actions\\/github-script:v9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github:actions\\/github_script:v9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/coverage_comment.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/setup-node@v6",
+   "type": "library",
+   "name": "actions/setup-node",
+   "version": "v6",
+   "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:v6:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/setup-node@v6",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/linters.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/setup-python@v6",
+   "type": "library",
+   "name": "actions/setup-python",
+   "version": "v6",
+   "cpe": "cpe:2.3:a:actions\\/setup-python:actions\\/setup-python:v6:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/setup-python@v6",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup-python:actions\\/setup_python:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_python:actions\\/setup-python:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_python:actions\\/setup_python:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-python:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_python:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/check-migrations.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/upload-artifact@v7",
+   "type": "library",
+   "name": "actions/upload-artifact",
+   "version": "v7",
+   "cpe": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload-artifact:v7:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/upload-artifact@v7",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload_artifact:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload-artifact:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload_artifact:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload-artifact:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload_artifact:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/coverage_tests.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/conda-incubator/setup-miniconda@835234971496cad1653abb28a638a281cf32541f",
+   "type": "library",
+   "name": "conda-incubator/setup-miniconda",
+   "version": "835234971496cad1653abb28a638a281cf32541f",
+   "cpe": "cpe:2.3:a:conda-incubator\\/setup-miniconda:conda-incubator\\/setup-miniconda:835234971496cad1653abb28a638a281cf32541f:*:*:*:*:*:*:*",
+   "purl": "pkg:github/conda-incubator/setup-miniconda@835234971496cad1653abb28a638a281cf32541f",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda-incubator\\/setup-miniconda:conda_incubator\\/setup_miniconda:835234971496cad1653abb28a638a281cf32541f:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda_incubator\\/setup_miniconda:conda-incubator\\/setup-miniconda:835234971496cad1653abb28a638a281cf32541f:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda_incubator\\/setup_miniconda:conda_incubator\\/setup_miniconda:835234971496cad1653abb28a638a281cf32541f:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda-incubator\\/setup:conda-incubator\\/setup-miniconda:835234971496cad1653abb28a638a281cf32541f:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda-incubator\\/setup:conda_incubator\\/setup_miniconda:835234971496cad1653abb28a638a281cf32541f:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda_incubator\\/setup:conda-incubator\\/setup-miniconda:835234971496cad1653abb28a638a281cf32541f:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda_incubator\\/setup:conda_incubator\\/setup_miniconda:835234971496cad1653abb28a638a281cf32541f:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda:conda-incubator\\/setup-miniconda:835234971496cad1653abb28a638a281cf32541f:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda:conda_incubator\\/setup_miniconda:835234971496cad1653abb28a638a281cf32541f:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/benchmark.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/conda-incubator/setup-miniconda@8ee1f361103df19b6f8c8655fd3967a8ecb162d5",
+   "type": "library",
+   "name": "conda-incubator/setup-miniconda",
+   "version": "8ee1f361103df19b6f8c8655fd3967a8ecb162d5",
+   "cpe": "cpe:2.3:a:conda-incubator\\/setup-miniconda:conda-incubator\\/setup-miniconda:8ee1f361103df19b6f8c8655fd3967a8ecb162d5:*:*:*:*:*:*:*",
+   "purl": "pkg:github/conda-incubator/setup-miniconda@8ee1f361103df19b6f8c8655fd3967a8ecb162d5",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda-incubator\\/setup-miniconda:conda_incubator\\/setup_miniconda:8ee1f361103df19b6f8c8655fd3967a8ecb162d5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda_incubator\\/setup_miniconda:conda-incubator\\/setup-miniconda:8ee1f361103df19b6f8c8655fd3967a8ecb162d5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda_incubator\\/setup_miniconda:conda_incubator\\/setup_miniconda:8ee1f361103df19b6f8c8655fd3967a8ecb162d5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda-incubator\\/setup:conda-incubator\\/setup-miniconda:8ee1f361103df19b6f8c8655fd3967a8ecb162d5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda-incubator\\/setup:conda_incubator\\/setup_miniconda:8ee1f361103df19b6f8c8655fd3967a8ecb162d5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda_incubator\\/setup:conda-incubator\\/setup-miniconda:8ee1f361103df19b6f8c8655fd3967a8ecb162d5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda_incubator\\/setup:conda_incubator\\/setup_miniconda:8ee1f361103df19b6f8c8655fd3967a8ecb162d5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda:conda-incubator\\/setup-miniconda:8ee1f361103df19b6f8c8655fd3967a8ecb162d5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:conda:conda_incubator\\/setup_miniconda:8ee1f361103df19b6f8c8655fd3967a8ecb162d5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/postgis.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/liskin/gh-problem-matcher-wrap@d31bb388d13cf879e93f878cb2550299f0afb460",
+   "type": "library",
+   "name": "liskin/gh-problem-matcher-wrap",
+   "version": "d31bb388d13cf879e93f878cb2550299f0afb460",
+   "cpe": "cpe:2.3:a:liskin\\/gh-problem-matcher-wrap:liskin\\/gh-problem-matcher-wrap:d31bb388d13cf879e93f878cb2550299f0afb460:*:*:*:*:*:*:*",
+   "purl": "pkg:github/liskin/gh-problem-matcher-wrap@d31bb388d13cf879e93f878cb2550299f0afb460",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:liskin\\/gh-problem-matcher-wrap:liskin\\/gh_problem_matcher_wrap:d31bb388d13cf879e93f878cb2550299f0afb460:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:liskin\\/gh_problem_matcher_wrap:liskin\\/gh-problem-matcher-wrap:d31bb388d13cf879e93f878cb2550299f0afb460:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:liskin\\/gh_problem_matcher_wrap:liskin\\/gh_problem_matcher_wrap:d31bb388d13cf879e93f878cb2550299f0afb460:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:liskin\\/gh-problem-matcher:liskin\\/gh-problem-matcher-wrap:d31bb388d13cf879e93f878cb2550299f0afb460:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:liskin\\/gh-problem-matcher:liskin\\/gh_problem_matcher_wrap:d31bb388d13cf879e93f878cb2550299f0afb460:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:liskin\\/gh_problem_matcher:liskin\\/gh-problem-matcher-wrap:d31bb388d13cf879e93f878cb2550299f0afb460:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:liskin\\/gh_problem_matcher:liskin\\/gh_problem_matcher_wrap:d31bb388d13cf879e93f878cb2550299f0afb460:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:liskin\\/gh-problem:liskin\\/gh-problem-matcher-wrap:d31bb388d13cf879e93f878cb2550299f0afb460:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:liskin\\/gh-problem:liskin\\/gh_problem_matcher_wrap:d31bb388d13cf879e93f878cb2550299f0afb460:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:liskin\\/gh_problem:liskin\\/gh-problem-matcher-wrap:d31bb388d13cf879e93f878cb2550299f0afb460:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:liskin\\/gh_problem:liskin\\/gh_problem_matcher_wrap:d31bb388d13cf879e93f878cb2550299f0afb460:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:liskin\\/gh:liskin\\/gh-problem-matcher-wrap:d31bb388d13cf879e93f878cb2550299f0afb460:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:liskin\\/gh:liskin\\/gh_problem_matcher_wrap:d31bb388d13cf879e93f878cb2550299f0afb460:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/linters.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/psf/black@stable",
+   "type": "library",
+   "name": "psf/black",
+   "version": "stable",
+   "cpe": "cpe:2.3:a:psf\\/black:psf\\/black:stable:*:*:*:*:*:*:*",
+   "purl": "pkg:github/psf/black@stable",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/linters.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/zizmorcore/zizmor-action@v0.3.0",
+   "type": "library",
+   "name": "zizmorcore/zizmor-action",
+   "version": "v0.3.0",
+   "cpe": "cpe:2.3:a:zizmorcore\\/zizmor-action:zizmorcore\\/zizmor-action:v0.3.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/zizmorcore/zizmor-action@v0.3.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:zizmorcore\\/zizmor-action:zizmorcore\\/zizmor_action:v0.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:zizmorcore\\/zizmor_action:zizmorcore\\/zizmor-action:v0.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:zizmorcore\\/zizmor_action:zizmorcore\\/zizmor_action:v0.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:zizmorcore\\/zizmor:zizmorcore\\/zizmor-action:v0.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:zizmorcore\\/zizmor:zizmorcore\\/zizmor_action:v0.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/linters.yml"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:github/django/django",
+   "dependsOn": [
+    "pkg:github/actions/cache@v6",
+    "pkg:github/actions/checkout@v7",
+    "pkg:github/actions/download-artifact@v8",
+    "pkg:github/actions/github-script@v9",
+    "pkg:github/actions/setup-node@v6",
+    "pkg:github/actions/setup-python@v6",
+    "pkg:github/actions/upload-artifact@v7",
+    "pkg:github/conda-incubator/setup-miniconda@835234971496cad1653abb28a638a281cf32541f",
+    "pkg:github/conda-incubator/setup-miniconda@8ee1f361103df19b6f8c8655fd3967a8ecb162d5",
+    "pkg:github/liskin/gh-problem-matcher-wrap@d31bb388d13cf879e93f878cb2550299f0afb460",
+    "pkg:github/psf/black@stable",
+    "pkg:github/zizmorcore/zizmor-action@v0.3.0"
+   ]
+  },
+  {
+   "ref": "pkg:github/actions/cache@v6",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/checkout@v7",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/download-artifact@v8",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/github-script@v9",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/setup-node@v6",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/setup-python@v6",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/upload-artifact@v7",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/conda-incubator/setup-miniconda@835234971496cad1653abb28a638a281cf32541f",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/conda-incubator/setup-miniconda@8ee1f361103df19b6f8c8655fd3967a8ecb162d5",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/liskin/gh-problem-matcher-wrap@d31bb388d13cf879e93f878cb2550299f0afb460",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/psf/black@stable",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/zizmorcore/zizmor-action@v0.3.0",
+   "dependsOn": []
+  }
+ ]
+}

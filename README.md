@@ -27,7 +27,7 @@ Data collected 13 Dec 2026.
 | | Package dependencies | Third party actions |
 |---|---|---|
 | Have at least one weak one | 61% | 44% |
-| Have at least one with a known advisory | 0% | 44% |
+| Have at least one with a known advisory | 0% | 50% |
 | Have at least one with no Scorecard data | 72% | |
 | Use any third party action at all | | 94% |
 
@@ -35,7 +35,7 @@ What I take from this:
 
 1. **A good score does not stop risk coming in.** 61% of the well scored packages depend on at least one weak package, and 44% run at least one weak action in CI.
 2. **No known advisories in dependencies is expected here.** deps.dev resolves every release with today's newest matching dependencies, so it shows what a fresh install gets, not what people really run. The committed lockfiles tell a very different story (see [What projects really install](#what-projects-really-install)).
-3. **The action advisories need care.** OSV is asked about the action by name, so the 44% counts any advisory ever filed for that action, not only ones that affect the pinned version.
+3. **The action advisories need care.** OSV is asked about the action by name, so the 50% counts any advisory ever filed for that action. When the pinned version is checked against each advisory's range, it is 2 of 18 (see [GitHub Actions in GUAC and OSV](#github-actions-in-guac-and-osv)).
 4. **Pinning is not the same as safe.** 755 of 855 `uses:` lines are pinned to a full commit SHA, and 7 (package, action) pairs still pin a weak action. Pinning stops the action from changing under you. It does not make the action itself better maintained.
 5. **Missing data is a real problem.** 72% of the well scored packages have at least one dependency with no Scorecard result. The results that do exist range from 2022-08-15 to 2026-12-12.
 
@@ -116,6 +116,36 @@ deps.dev [announced](https://github.com/google/deps.dev/issues/427) that from 14
 
 So this method only works for releases published before 14 Dec 2026. For anything newer, the graph has to be resolved by the study itself. Two ways already tried here: install into an empty folder and read it back with Syft (`crosscheck_syft.py`), and scan committed lockfiles with osv-scanner (`lockfiles.py`). I think a BEAR pipeline should be built on those rather than on a precomputed graph.
 
+## GitHub Actions in GUAC and OSV
+
+The BEAR plan links the data in [GUAC](https://github.com/guacsec/guac). I loaded the actions each root uses into GUAC v1.1.0 to see what it adds to them ([results/guac.md](results/guac.md), `scripts/guac_actions.py`). Each root became one CycloneDX 1.6 SBOM made by Syft from its workflow files, ingested with `--add-vuln-on-ingest --add-depsdev-on-ingest`.
+
+| What GUAC has after ingest | Count |
+|---|---|
+| Action versions | 333 |
+| Dependency edges (root uses action) | 558 |
+| Vulnerability certifications | 333, all "no vulnerability" |
+| Source repo links | 0 |
+| Scorecards | 0 |
+
+GUAC stores the actions and the edges correctly, but it adds nothing to them:
+
+- **No Scorecards or source links.** GUAC gets both from deps.dev, and deps.dev does not cover GitHub Actions. In this study the actions' Scorecards came straight from the Scorecard API by repo.
+- **No advisories, even where they exist.** For GitHub Actions, the OSV API answers only a query by ecosystem and name with no version. Take `tj-actions/changed-files`, which has GHSA-mcph-m25j-8j63, affected below 41: asked by name it returns the advisory, but asked for version 40.0.0 or v35, or by package URL (`pkg:github/...`, with or without a version), it returns nothing. GUAC asks OSV by package URL, so every action comes out as "no vulnerability".
+
+So in a GUAC based pipeline, actions would look clean and unscored. They need their own path: Scorecard by repo, and advisory ranges checked by the pipeline.
+
+I did that check here ([results/action_versions.md](results/action_versions.md), `scripts/action_versions.py`): fetch each advisory, take the pinned version (a full tag as is, a floating tag like `v4` as the newest release in that major, a commit SHA turned into its tag where known), and compare it with the advisory's ranges. For the 18 well scored roots:
+
+| | Roots |
+|---|---|
+| Use a third party action with any advisory, by name | 9 of 18 |
+| Pin a version that is inside an advisory's range | 2 of 18 |
+
+Both are `pypa/gh-action-pypi-publish` below 1.14.3 (GHSA-5xjx-3w67-w9x9, from 30 Oct 2026). Of the 130 third party action uses, 6 SHA pins could not be turned into a tag and 6 refs were not versions, so those were not checked. Syft also takes the version of a SHA pin from the comment next to it, and one of those comments is wrong (see the comment check above), so a check by commit would be safer. Some advisories carry a `GIT` range with commit hashes, which would allow that.
+
+An earlier version of this README said 44% for actions with an advisory by name. The lookup was case sensitive and missed `SonarSource/sonarqube-scan-action`; it is 50%.
+
 ## Thoughts on the open design questions
 
 - **Thresholds**: 7 and 4 are a starting point, and `analyze.py` takes them as arguments. The test above shows the package answer barely moves but the action answer swings from 6% to 94%, so I would report actions with a range of thresholds, not one number.
@@ -143,6 +173,8 @@ uv run scripts/deeper.py            # thresholds and depth
 uv run scripts/lockfiles.py         # committed lockfiles, needs osv-scanner
 uv run scripts/crosscheck_syft.py   # deps.dev against a real install, needs npm
 GITHUB_AUTH_TOKEN=$(gh auth token) uv run scripts/fresh_scores.py   # needs the scorecard CLI
+uv run scripts/action_versions.py   # pinned action versions against advisory ranges
+uv run scripts/guac_actions.py      # actions through GUAC, needs Docker
 ```
 
 `data/raw` holds every API answer from the run above, so `analyze.py` gives the same tables without going online.
@@ -155,5 +187,6 @@ GITHUB_AUTH_TOKEN=$(gh auth token) uv run scripts/fresh_scores.py   # needs the 
 | `scripts/collect.py` | Collects dependencies, Scorecard, OSV and workflow data |
 | `scripts/analyze.py` | Turns the dataset into the main tables |
 | `scripts/deeper.py`, `lockfiles.py`, `crosscheck_syft.py`, `fresh_scores.py` | The checks in "Checking the method" |
+| `scripts/action_versions.py`, `guac_actions.py` | The checks in "GitHub Actions in GUAC and OSV" |
 | `data/` | The dataset and the cached API answers |
 | `results/` | `summary.md`, per-package numbers, the weak action jobs, and one file per check |

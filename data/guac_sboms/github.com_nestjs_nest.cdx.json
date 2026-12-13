@@ -1,0 +1,219 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:feacf89d-31d8-415f-9b16-7e829179ec15",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T19:55:20+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:github/nestjs/nest",
+   "type": "application",
+   "name": "github.com/nestjs/nest",
+   "purl": "pkg:github/nestjs/nest"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:github/actions/checkout@v7",
+   "type": "library",
+   "name": "actions/checkout",
+   "version": "v7",
+   "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v7:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/checkout@v7",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/codeql-analysis.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/github/codeql-action@v4.39.5#analyze",
+   "type": "library",
+   "name": "github/codeql-action/analyze",
+   "version": "v4.39.5",
+   "cpe": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql-action\\/analyze:v4.39.5:*:*:*:*:*:*:*",
+   "purl": "pkg:github/github/codeql-action@v4.39.5#analyze",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql_action\\/analyze:v4.39.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql-action\\/analyze:v4.39.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql_action\\/analyze:v4.39.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/analyze:v4.39.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/analyze:v4.39.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/codeql-analysis.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/github/codeql-action@v4.39.5#autobuild",
+   "type": "library",
+   "name": "github/codeql-action/autobuild",
+   "version": "v4.39.5",
+   "cpe": "cpe:2.3:a:github\\/codeql-action\\/autobuild:github\\/codeql-action\\/autobuild:v4.39.5:*:*:*:*:*:*:*",
+   "purl": "pkg:github/github/codeql-action@v4.39.5#autobuild",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql-action\\/autobuild:github\\/codeql_action\\/autobuild:v4.39.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql_action\\/autobuild:github\\/codeql-action\\/autobuild:v4.39.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql_action\\/autobuild:github\\/codeql_action\\/autobuild:v4.39.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/autobuild:v4.39.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/autobuild:v4.39.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/codeql-analysis.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/github/codeql-action@v4.39.5#init",
+   "type": "library",
+   "name": "github/codeql-action/init",
+   "version": "v4.39.5",
+   "cpe": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql-action\\/init:v4.39.5:*:*:*:*:*:*:*",
+   "purl": "pkg:github/github/codeql-action@v4.39.5#init",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql_action\\/init:v4.39.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql-action\\/init:v4.39.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql_action\\/init:v4.39.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/init:v4.39.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/init:v4.39.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/codeql-analysis.yml"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:github/nestjs/nest",
+   "dependsOn": [
+    "pkg:github/actions/checkout@v7",
+    "pkg:github/github/codeql-action@v4.39.5#analyze",
+    "pkg:github/github/codeql-action@v4.39.5#autobuild",
+    "pkg:github/github/codeql-action@v4.39.5#init"
+   ]
+  },
+  {
+   "ref": "pkg:github/actions/checkout@v7",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/github/codeql-action@v4.39.5#analyze",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/github/codeql-action@v4.39.5#autobuild",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/github/codeql-action@v4.39.5#init",
+   "dependsOn": []
+  }
+ ]
+}

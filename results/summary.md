@@ -16,7 +16,7 @@ Roots: 40 packages, 39 with a GitHub source repo, 18 well scored.
 | | Package dependencies | Workflow actions (third party) |
 |---|---|---|
 | Roots with at least one weak one | 61% | 44% |
-| Roots with at least one with a known advisory | 0% | 44% |
+| Roots with at least one with a known advisory | 0% | 50% |
 | Roots with at least one with no Scorecard data | 72% | |
 | Roots that use any third party action | | 94% |
 

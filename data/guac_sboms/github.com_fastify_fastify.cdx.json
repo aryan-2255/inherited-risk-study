@@ -1,0 +1,801 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:5d446850-be9e-475c-982f-28c1cf84fda0",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T19:54:56+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:github/fastify/fastify",
+   "type": "application",
+   "name": "github.com/fastify/fastify",
+   "purl": "pkg:github/fastify/fastify"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:github/JustinBeckwith/linkinator-action@2.4.2",
+   "type": "library",
+   "name": "JustinBeckwith/linkinator-action",
+   "version": "2.4.2",
+   "cpe": "cpe:2.3:a:JustinBeckwith\\/linkinator-action:JustinBeckwith\\/linkinator-action:2.4.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/JustinBeckwith/linkinator-action@2.4.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:JustinBeckwith\\/linkinator-action:JustinBeckwith\\/linkinator_action:2.4.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:JustinBeckwith\\/linkinator_action:JustinBeckwith\\/linkinator-action:2.4.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:JustinBeckwith\\/linkinator_action:JustinBeckwith\\/linkinator_action:2.4.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:JustinBeckwith\\/linkinator:JustinBeckwith\\/linkinator-action:2.4.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:JustinBeckwith\\/linkinator:JustinBeckwith\\/linkinator_action:2.4.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/links-check.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/checkout@v7.0.0",
+   "type": "library",
+   "name": "actions/checkout",
+   "version": "v7.0.0",
+   "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v7.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/checkout@v7.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/ci-alternative-runtime.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/github-script@v9.0.0",
+   "type": "library",
+   "name": "actions/github-script",
+   "version": "v9.0.0",
+   "cpe": "cpe:2.3:a:actions\\/github-script:actions\\/github-script:v9.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/github-script@v9.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github-script:actions\\/github_script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github_script:actions\\/github-script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github_script:actions\\/github_script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github:actions\\/github-script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github:actions\\/github_script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/citgm-package.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/labeler@v7.0.0",
+   "type": "library",
+   "name": "actions/labeler",
+   "version": "v7.0.0",
+   "cpe": "cpe:2.3:a:actions\\/labeler:actions\\/labeler:v7.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/labeler@v7.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/labeler.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/setup-node@v7.0.0",
+   "type": "library",
+   "name": "actions/setup-node",
+   "version": "v7.0.0",
+   "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:v7.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/setup-node@v7.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/ci.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/fastify/action-pr-title@v0.2",
+   "type": "library",
+   "name": "fastify/action-pr-title",
+   "version": "v0.2",
+   "cpe": "cpe:2.3:a:fastify\\/action-pr-title:fastify\\/action-pr-title:v0.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/fastify/action-pr-title@v0.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/action-pr-title:fastify\\/action_pr_title:v0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/action_pr_title:fastify\\/action-pr-title:v0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/action_pr_title:fastify\\/action_pr_title:v0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/action-pr:fastify\\/action-pr-title:v0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/action-pr:fastify\\/action_pr_title:v0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/action_pr:fastify\\/action-pr-title:v0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/action_pr:fastify\\/action_pr_title:v0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/action:fastify\\/action-pr-title:v0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/action:fastify\\/action_pr_title:v0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/pull-request-title.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/fastify/github-action-merge-dependabot@v3.15.0",
+   "type": "library",
+   "name": "fastify/github-action-merge-dependabot",
+   "version": "v3.15.0",
+   "cpe": "cpe:2.3:a:fastify\\/github-action-merge-dependabot:fastify\\/github-action-merge-dependabot:v3.15.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/fastify/github-action-merge-dependabot@v3.15.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/github-action-merge-dependabot:fastify\\/github_action_merge_dependabot:v3.15.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/github_action_merge_dependabot:fastify\\/github-action-merge-dependabot:v3.15.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/github_action_merge_dependabot:fastify\\/github_action_merge_dependabot:v3.15.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/github-action-merge:fastify\\/github-action-merge-dependabot:v3.15.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/github-action-merge:fastify\\/github_action_merge_dependabot:v3.15.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/github_action_merge:fastify\\/github-action-merge-dependabot:v3.15.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/github_action_merge:fastify\\/github_action_merge_dependabot:v3.15.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/github-action:fastify\\/github-action-merge-dependabot:v3.15.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/github-action:fastify\\/github_action_merge_dependabot:v3.15.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/github_action:fastify\\/github-action-merge-dependabot:v3.15.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/github_action:fastify\\/github_action_merge_dependabot:v3.15.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/github:fastify\\/github-action-merge-dependabot:v3.15.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:fastify\\/github:fastify\\/github_action_merge_dependabot:v3.15.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/ci.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/lycheeverse/lychee-action@2.8.0",
+   "type": "library",
+   "name": "lycheeverse/lychee-action",
+   "version": "2.8.0",
+   "cpe": "cpe:2.3:a:lycheeverse\\/lychee-action:lycheeverse\\/lychee-action:2.8.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/lycheeverse/lychee-action@2.8.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:lycheeverse\\/lychee-action:lycheeverse\\/lychee_action:2.8.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:lycheeverse\\/lychee_action:lycheeverse\\/lychee-action:2.8.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:lycheeverse\\/lychee_action:lycheeverse\\/lychee_action:2.8.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:lycheeverse\\/lychee:lycheeverse\\/lychee-action:2.8.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:lycheeverse\\/lychee:lycheeverse\\/lychee_action:2.8.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/links-check.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/nearform-actions/github-action-test-compare@v1.0.26",
+   "type": "library",
+   "name": "nearform-actions/github-action-test-compare",
+   "version": "v1.0.26",
+   "cpe": "cpe:2.3:a:nearform-actions\\/github-action-test-compare:nearform-actions\\/github-action-test-compare:v1.0.26:*:*:*:*:*:*:*",
+   "purl": "pkg:github/nearform-actions/github-action-test-compare@v1.0.26",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform-actions\\/github-action-test-compare:nearform_actions\\/github_action_test_compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform_actions\\/github_action_test_compare:nearform-actions\\/github-action-test-compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform_actions\\/github_action_test_compare:nearform_actions\\/github_action_test_compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform-actions\\/github-action-test:nearform-actions\\/github-action-test-compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform-actions\\/github-action-test:nearform_actions\\/github_action_test_compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform_actions\\/github_action_test:nearform-actions\\/github-action-test-compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform_actions\\/github_action_test:nearform_actions\\/github_action_test_compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform-actions\\/github-action:nearform-actions\\/github-action-test-compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform-actions\\/github-action:nearform_actions\\/github_action_test_compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform_actions\\/github_action:nearform-actions\\/github-action-test-compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform_actions\\/github_action:nearform_actions\\/github_action_test_compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform-actions\\/github:nearform-actions\\/github-action-test-compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform-actions\\/github:nearform_actions\\/github_action_test_compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform_actions\\/github:nearform-actions\\/github-action-test-compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform_actions\\/github:nearform_actions\\/github_action_test_compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform:nearform-actions\\/github-action-test-compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nearform:nearform_actions\\/github_action_test_compare:v1.0.26:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/test-compare.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/nodesource/setup-nsolid@v1.0.1",
+   "type": "library",
+   "name": "nodesource/setup-nsolid",
+   "version": "v1.0.1",
+   "cpe": "cpe:2.3:a:nodesource\\/setup-nsolid:nodesource\\/setup-nsolid:v1.0.1:*:*:*:*:*:*:*",
+   "purl": "pkg:github/nodesource/setup-nsolid@v1.0.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nodesource\\/setup-nsolid:nodesource\\/setup_nsolid:v1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nodesource\\/setup_nsolid:nodesource\\/setup-nsolid:v1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nodesource\\/setup_nsolid:nodesource\\/setup_nsolid:v1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nodesource\\/setup:nodesource\\/setup-nsolid:v1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:nodesource\\/setup:nodesource\\/setup_nsolid:v1.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/ci-alternative-runtime.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/octokit/request-action@v3.0.0",
+   "type": "library",
+   "name": "octokit/request-action",
+   "version": "v3.0.0",
+   "cpe": "cpe:2.3:a:octokit\\/request-action:octokit\\/request-action:v3.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/octokit/request-action@v3.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:octokit\\/request-action:octokit\\/request_action:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:octokit\\/request_action:octokit\\/request-action:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:octokit\\/request_action:octokit\\/request_action:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:octokit\\/request:octokit\\/request-action:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:octokit\\/request:octokit\\/request_action:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/citgm.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/pnpm/action-setup@v6.0.4",
+   "type": "library",
+   "name": "pnpm/action-setup",
+   "version": "v6.0.4",
+   "cpe": "cpe:2.3:a:pnpm\\/action-setup:pnpm\\/action-setup:v6.0.4:*:*:*:*:*:*:*",
+   "purl": "pkg:github/pnpm/action-setup@v6.0.4",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pnpm\\/action-setup:pnpm\\/action_setup:v6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pnpm\\/action_setup:pnpm\\/action-setup:v6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pnpm\\/action_setup:pnpm\\/action_setup:v6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pnpm\\/action:pnpm\\/action-setup:v6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pnpm\\/action:pnpm\\/action_setup:v6.0.4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/integration-alternative-runtimes.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/tibdex/backport@v2.0.4",
+   "type": "library",
+   "name": "tibdex/backport",
+   "version": "v2.0.4",
+   "cpe": "cpe:2.3:a:tibdex\\/backport:tibdex\\/backport:v2.0.4:*:*:*:*:*:*:*",
+   "purl": "pkg:github/tibdex/backport@v2.0.4",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/backport.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/xt0rted/markdownlint-problem-matcher@v3.0.0",
+   "type": "library",
+   "name": "xt0rted/markdownlint-problem-matcher",
+   "version": "v3.0.0",
+   "cpe": "cpe:2.3:a:xt0rted\\/markdownlint-problem-matcher:xt0rted\\/markdownlint-problem-matcher:v3.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/xt0rted/markdownlint-problem-matcher@v3.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xt0rted\\/markdownlint-problem-matcher:xt0rted\\/markdownlint_problem_matcher:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xt0rted\\/markdownlint_problem_matcher:xt0rted\\/markdownlint-problem-matcher:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xt0rted\\/markdownlint_problem_matcher:xt0rted\\/markdownlint_problem_matcher:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xt0rted\\/markdownlint-problem:xt0rted\\/markdownlint-problem-matcher:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xt0rted\\/markdownlint-problem:xt0rted\\/markdownlint_problem_matcher:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xt0rted\\/markdownlint_problem:xt0rted\\/markdownlint-problem-matcher:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xt0rted\\/markdownlint_problem:xt0rted\\/markdownlint_problem_matcher:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xt0rted\\/markdownlint:xt0rted\\/markdownlint-problem-matcher:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:xt0rted\\/markdownlint:xt0rted\\/markdownlint_problem_matcher:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/md-lint.yml"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:github/fastify/fastify",
+   "dependsOn": [
+    "pkg:github/JustinBeckwith/linkinator-action@2.4.2",
+    "pkg:github/actions/checkout@v7.0.0",
+    "pkg:github/actions/github-script@v9.0.0",
+    "pkg:github/actions/labeler@v7.0.0",
+    "pkg:github/actions/setup-node@v7.0.0",
+    "pkg:github/fastify/action-pr-title@v0.2",
+    "pkg:github/fastify/github-action-merge-dependabot@v3.15.0",
+    "pkg:github/lycheeverse/lychee-action@2.8.0",
+    "pkg:github/nearform-actions/github-action-test-compare@v1.0.26",
+    "pkg:github/nodesource/setup-nsolid@v1.0.1",
+    "pkg:github/octokit/request-action@v3.0.0",
+    "pkg:github/pnpm/action-setup@v6.0.4",
+    "pkg:github/tibdex/backport@v2.0.4",
+    "pkg:github/xt0rted/markdownlint-problem-matcher@v3.0.0"
+   ]
+  },
+  {
+   "ref": "pkg:github/JustinBeckwith/linkinator-action@2.4.2",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/checkout@v7.0.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/github-script@v9.0.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/labeler@v7.0.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/setup-node@v7.0.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/fastify/action-pr-title@v0.2",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/fastify/github-action-merge-dependabot@v3.15.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/lycheeverse/lychee-action@2.8.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/nearform-actions/github-action-test-compare@v1.0.26",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/nodesource/setup-nsolid@v1.0.1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/octokit/request-action@v3.0.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/pnpm/action-setup@v6.0.4",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/tibdex/backport@v2.0.4",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/xt0rted/markdownlint-problem-matcher@v3.0.0",
+   "dependsOn": []
+  }
+ ]
+}

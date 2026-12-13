@@ -1,0 +1,262 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:60f7f648-59e1-4838-bc20-7cc13b0c49e1",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T19:54:58+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:github/remy/nodemon",
+   "type": "application",
+   "name": "github.com/remy/nodemon",
+   "purl": "pkg:github/remy/nodemon"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:github/actions/checkout@v2",
+   "type": "library",
+   "name": "actions/checkout",
+   "version": "v2",
+   "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/checkout@v2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/node.js.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/checkout@v4",
+   "type": "library",
+   "name": "actions/checkout",
+   "version": "v4",
+   "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v4:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/checkout@v4",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/release.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/setup-node@v4",
+   "type": "library",
+   "name": "actions/setup-node",
+   "version": "v4",
+   "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:v4:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/setup-node@v4",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:v4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:v4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:v4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:v4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:v4:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/node.js.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/stale@v3",
+   "type": "library",
+   "name": "actions/stale",
+   "version": "v3",
+   "cpe": "cpe:2.3:a:actions\\/stale:actions\\/stale:v3:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/stale@v3",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/stale.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/agenthunt/conventional-commit-checker-action@v1.0.0",
+   "type": "library",
+   "name": "agenthunt/conventional-commit-checker-action",
+   "version": "v1.0.0",
+   "cpe": "cpe:2.3:a:agenthunt\\/conventional-commit-checker-action:agenthunt\\/conventional-commit-checker-action:v1.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/agenthunt/conventional-commit-checker-action@v1.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:agenthunt\\/conventional-commit-checker-action:agenthunt\\/conventional_commit_checker_action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:agenthunt\\/conventional_commit_checker_action:agenthunt\\/conventional-commit-checker-action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:agenthunt\\/conventional_commit_checker_action:agenthunt\\/conventional_commit_checker_action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:agenthunt\\/conventional-commit-checker:agenthunt\\/conventional-commit-checker-action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:agenthunt\\/conventional-commit-checker:agenthunt\\/conventional_commit_checker_action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:agenthunt\\/conventional_commit_checker:agenthunt\\/conventional-commit-checker-action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:agenthunt\\/conventional_commit_checker:agenthunt\\/conventional_commit_checker_action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:agenthunt\\/conventional-commit:agenthunt\\/conventional-commit-checker-action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:agenthunt\\/conventional-commit:agenthunt\\/conventional_commit_checker_action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:agenthunt\\/conventional_commit:agenthunt\\/conventional-commit-checker-action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:agenthunt\\/conventional_commit:agenthunt\\/conventional_commit_checker_action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:agenthunt\\/conventional:agenthunt\\/conventional-commit-checker-action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:agenthunt\\/conventional:agenthunt\\/conventional_commit_checker_action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/commits.yml"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:github/remy/nodemon",
+   "dependsOn": [
+    "pkg:github/actions/checkout@v2",
+    "pkg:github/actions/checkout@v4",
+    "pkg:github/actions/setup-node@v4",
+    "pkg:github/actions/stale@v3",
+    "pkg:github/agenthunt/conventional-commit-checker-action@v1.0.0"
+   ]
+  },
+  {
+   "ref": "pkg:github/actions/checkout@v2",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/checkout@v4",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/setup-node@v4",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/stale@v3",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/agenthunt/conventional-commit-checker-action@v1.0.0",
+   "dependsOn": []
+  }
+ ]
+}

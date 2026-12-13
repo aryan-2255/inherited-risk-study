@@ -1,0 +1,1456 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:e11a7903-5d9a-4331-9dd9-c6d47a6740b3",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T19:55:02+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:github/babel/babel",
+   "type": "application",
+   "name": "github.com/babel/babel",
+   "purl": "pkg:github/babel/babel"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:github/CodSpeedHQ/action@v5",
+   "type": "library",
+   "name": "CodSpeedHQ/action",
+   "version": "v5",
+   "cpe": "cpe:2.3:a:CodSpeedHQ\\/action:CodSpeedHQ\\/action:v5:*:*:*:*:*:*:*",
+   "purl": "pkg:github/CodSpeedHQ/action@v5",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/ci.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/MatteoGabriele/agentscan-action@v2.5.0",
+   "type": "library",
+   "name": "MatteoGabriele/agentscan-action",
+   "version": "v2.5.0",
+   "cpe": "cpe:2.3:a:MatteoGabriele\\/agentscan-action:MatteoGabriele\\/agentscan-action:v2.5.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/MatteoGabriele/agentscan-action@v2.5.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:MatteoGabriele\\/agentscan-action:MatteoGabriele\\/agentscan_action:v2.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:MatteoGabriele\\/agentscan_action:MatteoGabriele\\/agentscan-action:v2.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:MatteoGabriele\\/agentscan_action:MatteoGabriele\\/agentscan_action:v2.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:MatteoGabriele\\/agentscan:MatteoGabriele\\/agentscan-action:v2.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:MatteoGabriele\\/agentscan:MatteoGabriele\\/agentscan_action:v2.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/agent-scan.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/cache@v6#restore",
+   "type": "library",
+   "name": "actions/cache/restore",
+   "version": "v6",
+   "cpe": "cpe:2.3:a:actions\\/cache\\/restore:actions\\/cache\\/restore:v6:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/cache@v6#restore",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/ci.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/cache@v6#save",
+   "type": "library",
+   "name": "actions/cache/save",
+   "version": "v6",
+   "cpe": "cpe:2.3:a:actions\\/cache\\/save:actions\\/cache\\/save:v6:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/cache@v6#save",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/ci.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/checkout@v7",
+   "type": "library",
+   "name": "actions/checkout",
+   "version": "v7",
+   "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v7:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/checkout@v7",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/abort-release.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/checkout@v7.0.1",
+   "type": "library",
+   "name": "actions/checkout",
+   "version": "v7.0.1",
+   "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v7.0.1:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/checkout@v7.0.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/backport-7x.lock.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/create-github-app-token@v3",
+   "type": "library",
+   "name": "actions/create-github-app-token",
+   "version": "v3",
+   "cpe": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create-github-app-token:v3:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/create-github-app-token@v3",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create_github_app_token:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create-github-app-token:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create_github_app_token:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create-github-app-token:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create_github_app_token:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create-github-app-token:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create_github_app_token:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create-github:actions\\/create-github-app-token:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create-github:actions\\/create_github_app_token:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github:actions\\/create-github-app-token:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github:actions\\/create_github_app_token:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create:actions\\/create-github-app-token:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create:actions\\/create_github_app_token:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/abort-release.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/download-artifact@v8",
+   "type": "library",
+   "name": "actions/download-artifact",
+   "version": "v8",
+   "cpe": "cpe:2.3:a:actions\\/download-artifact:actions\\/download-artifact:v8:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/download-artifact@v8",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download-artifact:actions\\/download_artifact:v8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download_artifact:actions\\/download-artifact:v8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download_artifact:actions\\/download_artifact:v8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download:actions\\/download-artifact:v8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download:actions\\/download_artifact:v8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/ci.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/download-artifact@v8.0.1",
+   "type": "library",
+   "name": "actions/download-artifact",
+   "version": "v8.0.1",
+   "cpe": "cpe:2.3:a:actions\\/download-artifact:actions\\/download-artifact:v8.0.1:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/download-artifact@v8.0.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download-artifact:actions\\/download_artifact:v8.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download_artifact:actions\\/download-artifact:v8.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download_artifact:actions\\/download_artifact:v8.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download:actions\\/download-artifact:v8.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download:actions\\/download_artifact:v8.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/backport-7x.lock.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/github-script@v9",
+   "type": "library",
+   "name": "actions/github-script",
+   "version": "v9",
+   "cpe": "cpe:2.3:a:actions\\/github-script:actions\\/github-script:v9:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/github-script@v9",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github-script:actions\\/github_script:v9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github_script:actions\\/github-script:v9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github_script:actions\\/github_script:v9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github:actions\\/github-script:v9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github:actions\\/github_script:v9:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/repl.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/github-script@v9.0.0",
+   "type": "library",
+   "name": "actions/github-script",
+   "version": "v9.0.0",
+   "cpe": "cpe:2.3:a:actions\\/github-script:actions\\/github-script:v9.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/github-script@v9.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github-script:actions\\/github_script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github_script:actions\\/github-script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github_script:actions\\/github_script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github:actions\\/github-script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github:actions\\/github_script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/backport-7x.lock.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/setup-node@v7",
+   "type": "library",
+   "name": "actions/setup-node",
+   "version": "v7",
+   "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:v7:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/setup-node@v7",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/ci.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/setup-node@v7.0.0",
+   "type": "library",
+   "name": "actions/setup-node",
+   "version": "v7.0.0",
+   "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:v7.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/setup-node@v7.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/backport-7x.lock.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/upload-artifact@v7",
+   "type": "library",
+   "name": "actions/upload-artifact",
+   "version": "v7",
+   "cpe": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload-artifact:v7:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/upload-artifact@v7",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload_artifact:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload-artifact:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload_artifact:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload-artifact:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload_artifact:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/ci.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/upload-artifact@v7.0.1",
+   "type": "library",
+   "name": "actions/upload-artifact",
+   "version": "v7.0.1",
+   "cpe": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload-artifact:v7.0.1:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/upload-artifact@v7.0.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload_artifact:v7.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload-artifact:v7.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload_artifact:v7.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload-artifact:v7.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload_artifact:v7.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/backport-7x.lock.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/babel/actions@v2#create-comment",
+   "type": "library",
+   "name": "babel/actions/create-comment",
+   "version": "v2",
+   "cpe": "cpe:2.3:a:babel\\/actions\\/create-comment:babel\\/actions\\/create-comment:v2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/babel/actions@v2#create-comment",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/create-comment:babel\\/actions\\/create_comment:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/create_comment:babel\\/actions\\/create-comment:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/create_comment:babel\\/actions\\/create_comment:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/create:babel\\/actions\\/create-comment:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/create:babel\\/actions\\/create_comment:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/issue-triage.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/babel/actions@v2#create-pull-request",
+   "type": "library",
+   "name": "babel/actions/create-pull-request",
+   "version": "v2",
+   "cpe": "cpe:2.3:a:babel\\/actions\\/create-pull-request:babel\\/actions\\/create-pull-request:v2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/babel/actions@v2#create-pull-request",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/create-pull-request:babel\\/actions\\/create_pull_request:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/create_pull_request:babel\\/actions\\/create-pull-request:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/create_pull_request:babel\\/actions\\/create_pull_request:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/create-pull:babel\\/actions\\/create-pull-request:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/create-pull:babel\\/actions\\/create_pull_request:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/create_pull:babel\\/actions\\/create-pull-request:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/create_pull:babel\\/actions\\/create_pull_request:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/create:babel\\/actions\\/create-pull-request:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/create:babel\\/actions\\/create_pull_request:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/publish-data-update.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/babel/actions@v2#generate-lerna-changelog",
+   "type": "library",
+   "name": "babel/actions/generate-lerna-changelog",
+   "version": "v2",
+   "cpe": "cpe:2.3:a:babel\\/actions\\/generate-lerna-changelog:babel\\/actions\\/generate-lerna-changelog:v2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/babel/actions@v2#generate-lerna-changelog",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/generate-lerna-changelog:babel\\/actions\\/generate_lerna_changelog:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/generate_lerna_changelog:babel\\/actions\\/generate-lerna-changelog:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/generate_lerna_changelog:babel\\/actions\\/generate_lerna_changelog:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/generate-lerna:babel\\/actions\\/generate-lerna-changelog:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/generate-lerna:babel\\/actions\\/generate_lerna_changelog:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/generate_lerna:babel\\/actions\\/generate-lerna-changelog:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/generate_lerna:babel\\/actions\\/generate_lerna_changelog:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/generate:babel\\/actions\\/generate-lerna-changelog:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/generate:babel\\/actions\\/generate_lerna_changelog:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/release.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/babel/actions@v2#get-release-tags",
+   "type": "library",
+   "name": "babel/actions/get-release-tags",
+   "version": "v2",
+   "cpe": "cpe:2.3:a:babel\\/actions\\/get-release-tags:babel\\/actions\\/get-release-tags:v2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/babel/actions@v2#get-release-tags",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/get-release-tags:babel\\/actions\\/get_release_tags:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/get_release_tags:babel\\/actions\\/get-release-tags:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/get_release_tags:babel\\/actions\\/get_release_tags:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/get-release:babel\\/actions\\/get-release-tags:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/get-release:babel\\/actions\\/get_release_tags:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/get_release:babel\\/actions\\/get-release-tags:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/get_release:babel\\/actions\\/get_release_tags:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/get:babel\\/actions\\/get-release-tags:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/get:babel\\/actions\\/get_release_tags:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/release.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/babel/actions@v2#is-org-member",
+   "type": "library",
+   "name": "babel/actions/is-org-member",
+   "version": "v2",
+   "cpe": "cpe:2.3:a:babel\\/actions\\/is-org-member:babel\\/actions\\/is-org-member:v2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/babel/actions@v2#is-org-member",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/is-org-member:babel\\/actions\\/is_org_member:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/is_org_member:babel\\/actions\\/is-org-member:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/is_org_member:babel\\/actions\\/is_org_member:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/is-org:babel\\/actions\\/is-org-member:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/is-org:babel\\/actions\\/is_org_member:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/is_org:babel\\/actions\\/is-org-member:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/is_org:babel\\/actions\\/is_org_member:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/is:babel\\/actions\\/is-org-member:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/is:babel\\/actions\\/is_org_member:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/issue-triage.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/babel/actions@v2#publish-github-release",
+   "type": "library",
+   "name": "babel/actions/publish-github-release",
+   "version": "v2",
+   "cpe": "cpe:2.3:a:babel\\/actions\\/publish-github-release:babel\\/actions\\/publish-github-release:v2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/babel/actions@v2#publish-github-release",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/publish-github-release:babel\\/actions\\/publish_github_release:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/publish_github_release:babel\\/actions\\/publish-github-release:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/publish_github_release:babel\\/actions\\/publish_github_release:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/publish-github:babel\\/actions\\/publish-github-release:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/publish-github:babel\\/actions\\/publish_github_release:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/publish_github:babel\\/actions\\/publish-github-release:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/publish_github:babel\\/actions\\/publish_github_release:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/publish:babel\\/actions\\/publish-github-release:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/publish:babel\\/actions\\/publish_github_release:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/release.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/babel/actions@v2#update-changelog",
+   "type": "library",
+   "name": "babel/actions/update-changelog",
+   "version": "v2",
+   "cpe": "cpe:2.3:a:babel\\/actions\\/update-changelog:babel\\/actions\\/update-changelog:v2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/babel/actions@v2#update-changelog",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/update-changelog:babel\\/actions\\/update_changelog:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/update_changelog:babel\\/actions\\/update-changelog:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/update_changelog:babel\\/actions\\/update_changelog:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/update:babel\\/actions\\/update-changelog:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:babel\\/actions\\/update:babel\\/actions\\/update_changelog:v2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/release.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/codecov/codecov-action@v7",
+   "type": "library",
+   "name": "codecov/codecov-action",
+   "version": "v7",
+   "cpe": "cpe:2.3:a:codecov\\/codecov-action:codecov\\/codecov-action:v7:*:*:*:*:*:*:*",
+   "purl": "pkg:github/codecov/codecov-action@v7",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:codecov\\/codecov-action:codecov\\/codecov_action:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:codecov\\/codecov_action:codecov\\/codecov-action:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:codecov\\/codecov_action:codecov\\/codecov_action:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:codecov\\/codecov:codecov\\/codecov-action:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:codecov\\/codecov:codecov\\/codecov_action:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/ci.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/dessant/lock-threads@v6",
+   "type": "library",
+   "name": "dessant/lock-threads",
+   "version": "v6",
+   "cpe": "cpe:2.3:a:dessant\\/lock-threads:dessant\\/lock-threads:v6:*:*:*:*:*:*:*",
+   "purl": "pkg:github/dessant/lock-threads@v6",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock-threads:dessant\\/lock_threads:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock_threads:dessant\\/lock-threads:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock_threads:dessant\\/lock_threads:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock:dessant\\/lock-threads:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock:dessant\\/lock_threads:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/lock.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/github/gh-aw-actions@v0.89.21#setup",
+   "type": "library",
+   "name": "github/gh-aw-actions/setup",
+   "version": "v0.89.21",
+   "cpe": "cpe:2.3:a:github\\/gh-aw-actions\\/setup:github\\/gh-aw-actions\\/setup:v0.89.21:*:*:*:*:*:*:*",
+   "purl": "pkg:github/github/gh-aw-actions@v0.89.21#setup",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/gh-aw-actions\\/setup:github\\/gh_aw_actions\\/setup:v0.89.21:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/gh_aw_actions\\/setup:github\\/gh-aw-actions\\/setup:v0.89.21:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/gh_aw_actions\\/setup:github\\/gh_aw_actions\\/setup:v0.89.21:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/gh-aw:github\\/gh-aw-actions\\/setup:v0.89.21:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/gh-aw:github\\/gh_aw_actions\\/setup:v0.89.21:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/gh_aw:github\\/gh-aw-actions\\/setup:v0.89.21:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/gh_aw:github\\/gh_aw_actions\\/setup:v0.89.21:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/gh:github\\/gh-aw-actions\\/setup:v0.89.21:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/gh:github\\/gh_aw_actions\\/setup:v0.89.21:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/backport-7x.lock.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/imjohnbo/issue-bot@v3.4.5",
+   "type": "library",
+   "name": "imjohnbo/issue-bot",
+   "version": "v3.4.5",
+   "cpe": "cpe:2.3:a:imjohnbo\\/issue-bot:imjohnbo\\/issue-bot:v3.4.5:*:*:*:*:*:*:*",
+   "purl": "pkg:github/imjohnbo/issue-bot@v3.4.5",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:imjohnbo\\/issue-bot:imjohnbo\\/issue_bot:v3.4.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:imjohnbo\\/issue_bot:imjohnbo\\/issue-bot:v3.4.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:imjohnbo\\/issue_bot:imjohnbo\\/issue_bot:v3.4.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:imjohnbo\\/issue:imjohnbo\\/issue-bot:v3.4.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:imjohnbo\\/issue:imjohnbo\\/issue_bot:v3.4.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/reminders.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/re-actors/alls-green@v1.3.0",
+   "type": "library",
+   "name": "re-actors/alls-green",
+   "version": "v1.3.0",
+   "cpe": "cpe:2.3:a:re-actors\\/alls-green:re-actors\\/alls-green:v1.3.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/re-actors/alls-green@v1.3.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re-actors\\/alls-green:re_actors\\/alls_green:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re_actors\\/alls_green:re-actors\\/alls-green:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re_actors\\/alls_green:re_actors\\/alls_green:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re-actors\\/alls:re-actors\\/alls-green:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re-actors\\/alls:re_actors\\/alls_green:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re_actors\\/alls:re-actors\\/alls-green:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re_actors\\/alls:re_actors\\/alls_green:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re:re-actors\\/alls-green:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re:re_actors\\/alls_green:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/ci.yml"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:github/babel/babel",
+   "dependsOn": [
+    "pkg:github/CodSpeedHQ/action@v5",
+    "pkg:github/MatteoGabriele/agentscan-action@v2.5.0",
+    "pkg:github/actions/cache@v6#restore",
+    "pkg:github/actions/cache@v6#save",
+    "pkg:github/actions/checkout@v7",
+    "pkg:github/actions/checkout@v7.0.1",
+    "pkg:github/actions/create-github-app-token@v3",
+    "pkg:github/actions/download-artifact@v8",
+    "pkg:github/actions/download-artifact@v8.0.1",
+    "pkg:github/actions/github-script@v9",
+    "pkg:github/actions/github-script@v9.0.0",
+    "pkg:github/actions/setup-node@v7",
+    "pkg:github/actions/setup-node@v7.0.0",
+    "pkg:github/actions/upload-artifact@v7",
+    "pkg:github/actions/upload-artifact@v7.0.1",
+    "pkg:github/babel/actions@v2#create-comment",
+    "pkg:github/babel/actions@v2#create-pull-request",
+    "pkg:github/babel/actions@v2#generate-lerna-changelog",
+    "pkg:github/babel/actions@v2#get-release-tags",
+    "pkg:github/babel/actions@v2#is-org-member",
+    "pkg:github/babel/actions@v2#publish-github-release",
+    "pkg:github/babel/actions@v2#update-changelog",
+    "pkg:github/codecov/codecov-action@v7",
+    "pkg:github/dessant/lock-threads@v6",
+    "pkg:github/github/gh-aw-actions@v0.89.21#setup",
+    "pkg:github/imjohnbo/issue-bot@v3.4.5",
+    "pkg:github/re-actors/alls-green@v1.3.0"
+   ]
+  },
+  {
+   "ref": "pkg:github/CodSpeedHQ/action@v5",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/MatteoGabriele/agentscan-action@v2.5.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/cache@v6#restore",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/cache@v6#save",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/checkout@v7",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/checkout@v7.0.1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/create-github-app-token@v3",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/download-artifact@v8",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/download-artifact@v8.0.1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/github-script@v9",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/github-script@v9.0.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/setup-node@v7",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/setup-node@v7.0.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/upload-artifact@v7",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/upload-artifact@v7.0.1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/babel/actions@v2#create-comment",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/babel/actions@v2#create-pull-request",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/babel/actions@v2#generate-lerna-changelog",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/babel/actions@v2#get-release-tags",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/babel/actions@v2#is-org-member",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/babel/actions@v2#publish-github-release",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/babel/actions@v2#update-changelog",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/codecov/codecov-action@v7",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/dessant/lock-threads@v6",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/github/gh-aw-actions@v0.89.21#setup",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/imjohnbo/issue-bot@v3.4.5",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/re-actors/alls-green@v1.3.0",
+   "dependsOn": []
+  }
+ ]
+}

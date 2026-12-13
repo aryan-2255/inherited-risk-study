@@ -1,0 +1,820 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:81263356-d14d-4b4a-987b-0298b3992f19",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T19:55:07+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:github/vuejs/core",
+   "type": "application",
+   "name": "github.com/vuejs/core",
+   "purl": "pkg:github/vuejs/core"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:github/MatteoGabriele/agentscan-action@v2.8.0",
+   "type": "library",
+   "name": "MatteoGabriele/agentscan-action",
+   "version": "v2.8.0",
+   "cpe": "cpe:2.3:a:MatteoGabriele\\/agentscan-action:MatteoGabriele\\/agentscan-action:v2.8.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/MatteoGabriele/agentscan-action@v2.8.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:MatteoGabriele\\/agentscan-action:MatteoGabriele\\/agentscan_action:v2.8.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:MatteoGabriele\\/agentscan_action:MatteoGabriele\\/agentscan-action:v2.8.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:MatteoGabriele\\/agentscan_action:MatteoGabriele\\/agentscan_action:v2.8.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:MatteoGabriele\\/agentscan:MatteoGabriele\\/agentscan-action:v2.8.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:MatteoGabriele\\/agentscan:MatteoGabriele\\/agentscan_action:v2.8.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/agentscan.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions-cool/maintain-one-comment-backup@v3.0.0",
+   "type": "library",
+   "name": "actions-cool/maintain-one-comment-backup",
+   "version": "v3.0.0",
+   "cpe": "cpe:2.3:a:actions-cool\\/maintain-one-comment-backup:actions-cool\\/maintain-one-comment-backup:v3.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions-cool/maintain-one-comment-backup@v3.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions-cool\\/maintain-one-comment-backup:actions_cool\\/maintain_one_comment_backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions_cool\\/maintain_one_comment_backup:actions-cool\\/maintain-one-comment-backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions_cool\\/maintain_one_comment_backup:actions_cool\\/maintain_one_comment_backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions-cool\\/maintain-one-comment:actions-cool\\/maintain-one-comment-backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions-cool\\/maintain-one-comment:actions_cool\\/maintain_one_comment_backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions_cool\\/maintain_one_comment:actions-cool\\/maintain-one-comment-backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions_cool\\/maintain_one_comment:actions_cool\\/maintain_one_comment_backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions-cool\\/maintain-one:actions-cool\\/maintain-one-comment-backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions-cool\\/maintain-one:actions_cool\\/maintain_one_comment_backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions_cool\\/maintain_one:actions-cool\\/maintain-one-comment-backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions_cool\\/maintain_one:actions_cool\\/maintain_one_comment_backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions-cool\\/maintain:actions-cool\\/maintain-one-comment-backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions-cool\\/maintain:actions_cool\\/maintain_one_comment_backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions_cool\\/maintain:actions-cool\\/maintain-one-comment-backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions_cool\\/maintain:actions_cool\\/maintain_one_comment_backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions:actions-cool\\/maintain-one-comment-backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions:actions_cool\\/maintain_one_comment_backup:v3.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/size-report.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/cache@v6.1.0",
+   "type": "library",
+   "name": "actions/cache",
+   "version": "v6.1.0",
+   "cpe": "cpe:2.3:a:actions\\/cache:actions\\/cache:v6.1.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/cache@v6.1.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/test.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/checkout@v1.1.8",
+   "type": "library",
+   "name": "actions/checkout",
+   "version": "v1.1.8",
+   "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v1.1.8:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/checkout@v1.1.8",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/size-report.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/checkout@v7.0.1",
+   "type": "library",
+   "name": "actions/checkout",
+   "version": "v7.0.1",
+   "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v7.0.1:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/checkout@v7.0.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/autofix.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/github-script@v9.0.0",
+   "type": "library",
+   "name": "actions/github-script",
+   "version": "v9.0.0",
+   "cpe": "cpe:2.3:a:actions\\/github-script:actions\\/github-script:v9.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/github-script@v9.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github-script:actions\\/github_script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github_script:actions\\/github-script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github_script:actions\\/github_script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github:actions\\/github-script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github:actions\\/github_script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/agentscan.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/setup-node@v7.1.0",
+   "type": "library",
+   "name": "actions/setup-node",
+   "version": "v7.1.0",
+   "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:v7.1.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/setup-node@v7.1.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:v7.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:v7.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:v7.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:v7.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:v7.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/autofix.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/upload-artifact@v7.0.2",
+   "type": "library",
+   "name": "actions/upload-artifact",
+   "version": "v7.0.2",
+   "cpe": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload-artifact:v7.0.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/upload-artifact@v7.0.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload_artifact:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload-artifact:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload_artifact:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload-artifact:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload_artifact:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/size-data.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/autofix-ci/action@7a166d7532b277f34e16238930461bf77f9d7ed8",
+   "type": "library",
+   "name": "autofix-ci/action",
+   "version": "7a166d7532b277f34e16238930461bf77f9d7ed8",
+   "cpe": "cpe:2.3:a:autofix-ci\\/action:autofix-ci\\/action:7a166d7532b277f34e16238930461bf77f9d7ed8:*:*:*:*:*:*:*",
+   "purl": "pkg:github/autofix-ci/action@7a166d7532b277f34e16238930461bf77f9d7ed8",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:autofix-ci\\/action:autofix_ci\\/action:7a166d7532b277f34e16238930461bf77f9d7ed8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:autofix_ci\\/action:autofix-ci\\/action:7a166d7532b277f34e16238930461bf77f9d7ed8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:autofix_ci\\/action:autofix_ci\\/action:7a166d7532b277f34e16238930461bf77f9d7ed8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:autofix:autofix-ci\\/action:7a166d7532b277f34e16238930461bf77f9d7ed8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:autofix:autofix_ci\\/action:7a166d7532b277f34e16238930461bf77f9d7ed8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/autofix.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/dawidd6/action-download-artifact@v28",
+   "type": "library",
+   "name": "dawidd6/action-download-artifact",
+   "version": "v28",
+   "cpe": "cpe:2.3:a:dawidd6\\/action-download-artifact:dawidd6\\/action-download-artifact:v28:*:*:*:*:*:*:*",
+   "purl": "pkg:github/dawidd6/action-download-artifact@v28",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dawidd6\\/action-download-artifact:dawidd6\\/action_download_artifact:v28:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dawidd6\\/action_download_artifact:dawidd6\\/action-download-artifact:v28:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dawidd6\\/action_download_artifact:dawidd6\\/action_download_artifact:v28:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dawidd6\\/action-download:dawidd6\\/action-download-artifact:v28:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dawidd6\\/action-download:dawidd6\\/action_download_artifact:v28:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dawidd6\\/action_download:dawidd6\\/action-download-artifact:v28:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dawidd6\\/action_download:dawidd6\\/action_download_artifact:v28:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dawidd6\\/action:dawidd6\\/action-download-artifact:v28:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dawidd6\\/action:dawidd6\\/action_download_artifact:v28:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/size-report.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/dessant/lock-threads@v6.0.2",
+   "type": "library",
+   "name": "dessant/lock-threads",
+   "version": "v6.0.2",
+   "cpe": "cpe:2.3:a:dessant\\/lock-threads:dessant\\/lock-threads:v6.0.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/dessant/lock-threads@v6.0.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock-threads:dessant\\/lock_threads:v6.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock_threads:dessant\\/lock-threads:v6.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock_threads:dessant\\/lock_threads:v6.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock:dessant\\/lock-threads:v6.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock:dessant\\/lock_threads:v6.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/lock-closed-issues.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/juliangruber/read-file-action@v1.1.8",
+   "type": "library",
+   "name": "juliangruber/read-file-action",
+   "version": "v1.1.8",
+   "cpe": "cpe:2.3:a:juliangruber\\/read-file-action:juliangruber\\/read-file-action:v1.1.8:*:*:*:*:*:*:*",
+   "purl": "pkg:github/juliangruber/read-file-action@v1.1.8",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:juliangruber\\/read-file-action:juliangruber\\/read_file_action:v1.1.8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:juliangruber\\/read_file_action:juliangruber\\/read-file-action:v1.1.8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:juliangruber\\/read_file_action:juliangruber\\/read_file_action:v1.1.8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:juliangruber\\/read-file:juliangruber\\/read-file-action:v1.1.8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:juliangruber\\/read-file:juliangruber\\/read_file_action:v1.1.8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:juliangruber\\/read_file:juliangruber\\/read-file-action:v1.1.8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:juliangruber\\/read_file:juliangruber\\/read_file_action:v1.1.8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:juliangruber\\/read:juliangruber\\/read-file-action:v1.1.8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:juliangruber\\/read:juliangruber\\/read_file_action:v1.1.8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/size-report.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/pnpm/action-setup@v1.1.8",
+   "type": "library",
+   "name": "pnpm/action-setup",
+   "version": "v1.1.8",
+   "cpe": "cpe:2.3:a:pnpm\\/action-setup:pnpm\\/action-setup:v1.1.8:*:*:*:*:*:*:*",
+   "purl": "pkg:github/pnpm/action-setup@v1.1.8",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pnpm\\/action-setup:pnpm\\/action_setup:v1.1.8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pnpm\\/action_setup:pnpm\\/action-setup:v1.1.8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pnpm\\/action_setup:pnpm\\/action_setup:v1.1.8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pnpm\\/action:pnpm\\/action-setup:v1.1.8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pnpm\\/action:pnpm\\/action_setup:v1.1.8:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/size-report.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/pnpm/action-setup@v6.1.1",
+   "type": "library",
+   "name": "pnpm/action-setup",
+   "version": "v6.1.1",
+   "cpe": "cpe:2.3:a:pnpm\\/action-setup:pnpm\\/action-setup:v6.1.1:*:*:*:*:*:*:*",
+   "purl": "pkg:github/pnpm/action-setup@v6.1.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pnpm\\/action-setup:pnpm\\/action_setup:v6.1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pnpm\\/action_setup:pnpm\\/action-setup:v6.1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pnpm\\/action_setup:pnpm\\/action_setup:v6.1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pnpm\\/action:pnpm\\/action-setup:v6.1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pnpm\\/action:pnpm\\/action_setup:v6.1.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/autofix.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/yyx990803/release-tag@v1.0.0",
+   "type": "library",
+   "name": "yyx990803/release-tag",
+   "version": "v1.0.0",
+   "cpe": "cpe:2.3:a:yyx990803\\/release-tag:yyx990803\\/release-tag:v1.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/yyx990803/release-tag@v1.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:yyx990803\\/release-tag:yyx990803\\/release_tag:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:yyx990803\\/release_tag:yyx990803\\/release-tag:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:yyx990803\\/release_tag:yyx990803\\/release_tag:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:yyx990803\\/release:yyx990803\\/release-tag:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:yyx990803\\/release:yyx990803\\/release_tag:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/release.yml"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:github/vuejs/core",
+   "dependsOn": [
+    "pkg:github/MatteoGabriele/agentscan-action@v2.8.0",
+    "pkg:github/actions-cool/maintain-one-comment-backup@v3.0.0",
+    "pkg:github/actions/cache@v6.1.0",
+    "pkg:github/actions/checkout@v1.1.8",
+    "pkg:github/actions/checkout@v7.0.1",
+    "pkg:github/actions/github-script@v9.0.0",
+    "pkg:github/actions/setup-node@v7.1.0",
+    "pkg:github/actions/upload-artifact@v7.0.2",
+    "pkg:github/autofix-ci/action@7a166d7532b277f34e16238930461bf77f9d7ed8",
+    "pkg:github/dawidd6/action-download-artifact@v28",
+    "pkg:github/dessant/lock-threads@v6.0.2",
+    "pkg:github/juliangruber/read-file-action@v1.1.8",
+    "pkg:github/pnpm/action-setup@v1.1.8",
+    "pkg:github/pnpm/action-setup@v6.1.1",
+    "pkg:github/yyx990803/release-tag@v1.0.0"
+   ]
+  },
+  {
+   "ref": "pkg:github/MatteoGabriele/agentscan-action@v2.8.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions-cool/maintain-one-comment-backup@v3.0.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/cache@v6.1.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/checkout@v1.1.8",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/checkout@v7.0.1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/github-script@v9.0.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/setup-node@v7.1.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/upload-artifact@v7.0.2",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/autofix-ci/action@7a166d7532b277f34e16238930461bf77f9d7ed8",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/dawidd6/action-download-artifact@v28",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/dessant/lock-threads@v6.0.2",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/juliangruber/read-file-action@v1.1.8",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/pnpm/action-setup@v1.1.8",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/pnpm/action-setup@v6.1.1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/yyx990803/release-tag@v1.0.0",
+   "dependsOn": []
+  }
+ ]
+}

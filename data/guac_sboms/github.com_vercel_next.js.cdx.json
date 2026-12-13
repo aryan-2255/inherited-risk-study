@@ -1,0 +1,1111 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:1ecdae32-be10-4703-9e35-aa31ad0cbe38",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T19:54:54+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:github/vercel/next.js",
+   "type": "application",
+   "name": "github.com/vercel/next.js",
+   "purl": "pkg:github/vercel/next.js"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:github/CodSpeedHQ/action@v4.12.1",
+   "type": "library",
+   "name": "CodSpeedHQ/action",
+   "version": "v4.12.1",
+   "cpe": "cpe:2.3:a:CodSpeedHQ\\/action:CodSpeedHQ\\/action:v4.12.1:*:*:*:*:*:*:*",
+   "purl": "pkg:github/CodSpeedHQ/action@v4.12.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/turbopack-benchmark.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/cache@v5.0.5",
+   "type": "library",
+   "name": "actions/cache",
+   "version": "v5.0.5",
+   "cpe": "cpe:2.3:a:actions\\/cache:actions\\/cache:v5.0.5:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/cache@v5.0.5",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/build_and_deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/cache@v5.0.5#restore",
+   "type": "library",
+   "name": "actions/cache/restore",
+   "version": "v5.0.5",
+   "cpe": "cpe:2.3:a:actions\\/cache\\/restore:actions\\/cache\\/restore:v5.0.5:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/cache@v5.0.5#restore",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/build_and_deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/cache@v5.0.5#save",
+   "type": "library",
+   "name": "actions/cache/save",
+   "version": "v5.0.5",
+   "cpe": "cpe:2.3:a:actions\\/cache\\/save:actions\\/cache\\/save:v5.0.5:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/cache@v5.0.5#save",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/build_and_deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/checkout@v6.0.2",
+   "type": "library",
+   "name": "actions/checkout",
+   "version": "v6.0.2",
+   "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v6.0.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/checkout@v6.0.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/build_and_deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/create-github-app-token@v3.2.0",
+   "type": "library",
+   "name": "actions/create-github-app-token",
+   "version": "v3.2.0",
+   "cpe": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create-github-app-token:v3.2.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/create-github-app-token@v3.2.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create_github_app_token:v3.2.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create-github-app-token:v3.2.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create_github_app_token:v3.2.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create-github-app-token:v3.2.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create_github_app_token:v3.2.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create-github-app-token:v3.2.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create_github_app_token:v3.2.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create-github:actions\\/create-github-app-token:v3.2.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create-github:actions\\/create_github_app_token:v3.2.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github:actions\\/create-github-app-token:v3.2.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github:actions\\/create_github_app_token:v3.2.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create:actions\\/create-github-app-token:v3.2.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create:actions\\/create_github_app_token:v3.2.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/build_and_deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/download-artifact@v8.0.1",
+   "type": "library",
+   "name": "actions/download-artifact",
+   "version": "v8.0.1",
+   "cpe": "cpe:2.3:a:actions\\/download-artifact:actions\\/download-artifact:v8.0.1:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/download-artifact@v8.0.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download-artifact:actions\\/download_artifact:v8.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download_artifact:actions\\/download-artifact:v8.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download_artifact:actions\\/download_artifact:v8.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download:actions\\/download-artifact:v8.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download:actions\\/download_artifact:v8.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/build_and_deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/github-script@v9.0.0",
+   "type": "library",
+   "name": "actions/github-script",
+   "version": "v9.0.0",
+   "cpe": "cpe:2.3:a:actions\\/github-script:actions\\/github-script:v9.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/github-script@v9.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github-script:actions\\/github_script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github_script:actions\\/github-script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github_script:actions\\/github_script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github:actions\\/github-script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github:actions\\/github_script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/build_and_deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/setup-go@v7.0.0",
+   "type": "library",
+   "name": "actions/setup-go",
+   "version": "v7.0.0",
+   "cpe": "cpe:2.3:a:actions\\/setup-go:actions\\/setup-go:v7.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/setup-go@v7.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup-go:actions\\/setup_go:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_go:actions\\/setup-go:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_go:actions\\/setup_go:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-go:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_go:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/build_reusable.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/setup-node@v6.4.0",
+   "type": "library",
+   "name": "actions/setup-node",
+   "version": "v6.4.0",
+   "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:v6.4.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/setup-node@v6.4.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:v6.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:v6.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:v6.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:v6.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:v6.4.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/build_and_deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/upload-artifact@v7.0.1",
+   "type": "library",
+   "name": "actions/upload-artifact",
+   "version": "v7.0.1",
+   "cpe": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload-artifact:v7.0.1:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/upload-artifact@v7.0.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload_artifact:v7.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload-artifact:v7.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload_artifact:v7.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload-artifact:v7.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload_artifact:v7.0.1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/build_and_deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/ast-grep/action@v1.5.0",
+   "type": "library",
+   "name": "ast-grep/action",
+   "version": "v1.5.0",
+   "cpe": "cpe:2.3:a:ast-grep\\/action:ast-grep\\/action:v1.5.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/ast-grep/action@v1.5.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:ast-grep\\/action:ast_grep\\/action:v1.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:ast_grep\\/action:ast-grep\\/action:v1.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:ast_grep\\/action:ast_grep\\/action:v1.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:ast:ast-grep\\/action:v1.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:ast:ast_grep\\/action:v1.5.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/build_and_test.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/balazsorban44/nissuer@1.10.0",
+   "type": "library",
+   "name": "balazsorban44/nissuer",
+   "version": "1.10.0",
+   "cpe": "cpe:2.3:a:balazsorban44\\/nissuer:balazsorban44\\/nissuer:1.10.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/balazsorban44/nissuer@1.10.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/triage.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/dessant/lock-threads@v6.0.2",
+   "type": "library",
+   "name": "dessant/lock-threads",
+   "version": "v6.0.2",
+   "cpe": "cpe:2.3:a:dessant\\/lock-threads:dessant\\/lock-threads:v6.0.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/dessant/lock-threads@v6.0.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock-threads:dessant\\/lock_threads:v6.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock_threads:dessant\\/lock-threads:v6.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock_threads:dessant\\/lock_threads:v6.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock:dessant\\/lock-threads:v6.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock:dessant\\/lock_threads:v6.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/issue_lock.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/mmastrac/mmm-matrix@v1",
+   "type": "library",
+   "name": "mmastrac/mmm-matrix",
+   "version": "v1",
+   "cpe": "cpe:2.3:a:mmastrac\\/mmm-matrix:mmastrac\\/mmm-matrix:v1:*:*:*:*:*:*:*",
+   "purl": "pkg:github/mmastrac/mmm-matrix@v1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:mmastrac\\/mmm-matrix:mmastrac\\/mmm_matrix:v1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:mmastrac\\/mmm_matrix:mmastrac\\/mmm-matrix:v1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:mmastrac\\/mmm_matrix:mmastrac\\/mmm_matrix:v1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:mmastrac\\/mmm:mmastrac\\/mmm-matrix:v1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:mmastrac\\/mmm:mmastrac\\/mmm_matrix:v1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/build_and_deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/rstackjs/rspack-toolchain@c0b7f47d0d657adbc4fddb3b3f2b607019004491#download-rspack-binding",
+   "type": "library",
+   "name": "rstackjs/rspack-toolchain/download-rspack-binding",
+   "version": "c0b7f47d0d657adbc4fddb3b3f2b607019004491",
+   "cpe": "cpe:2.3:a:rstackjs\\/rspack-toolchain\\/download-rspack-binding:rstackjs\\/rspack-toolchain\\/download-rspack-binding:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*",
+   "purl": "pkg:github/rstackjs/rspack-toolchain@c0b7f47d0d657adbc4fddb3b3f2b607019004491#download-rspack-binding",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack-toolchain\\/download-rspack-binding:rstackjs\\/rspack_toolchain\\/download_rspack_binding:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack_toolchain\\/download_rspack_binding:rstackjs\\/rspack-toolchain\\/download-rspack-binding:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack_toolchain\\/download_rspack_binding:rstackjs\\/rspack_toolchain\\/download_rspack_binding:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack-toolchain\\/download-rspack:rstackjs\\/rspack-toolchain\\/download-rspack-binding:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack-toolchain\\/download-rspack:rstackjs\\/rspack_toolchain\\/download_rspack_binding:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack_toolchain\\/download_rspack:rstackjs\\/rspack-toolchain\\/download-rspack-binding:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack_toolchain\\/download_rspack:rstackjs\\/rspack_toolchain\\/download_rspack_binding:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack-toolchain\\/download:rstackjs\\/rspack-toolchain\\/download-rspack-binding:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack-toolchain\\/download:rstackjs\\/rspack_toolchain\\/download_rspack_binding:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack_toolchain\\/download:rstackjs\\/rspack-toolchain\\/download-rspack-binding:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack_toolchain\\/download:rstackjs\\/rspack_toolchain\\/download_rspack_binding:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack:rstackjs\\/rspack-toolchain\\/download-rspack-binding:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack:rstackjs\\/rspack_toolchain\\/download_rspack_binding:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/release-next-rspack.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/rstackjs/rspack-toolchain@c0b7f47d0d657adbc4fddb3b3f2b607019004491#get-napi-info",
+   "type": "library",
+   "name": "rstackjs/rspack-toolchain/get-napi-info",
+   "version": "c0b7f47d0d657adbc4fddb3b3f2b607019004491",
+   "cpe": "cpe:2.3:a:rstackjs\\/rspack-toolchain\\/get-napi-info:rstackjs\\/rspack-toolchain\\/get-napi-info:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*",
+   "purl": "pkg:github/rstackjs/rspack-toolchain@c0b7f47d0d657adbc4fddb3b3f2b607019004491#get-napi-info",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack-toolchain\\/get-napi-info:rstackjs\\/rspack_toolchain\\/get_napi_info:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack_toolchain\\/get_napi_info:rstackjs\\/rspack-toolchain\\/get-napi-info:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack_toolchain\\/get_napi_info:rstackjs\\/rspack_toolchain\\/get_napi_info:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack-toolchain\\/get-napi:rstackjs\\/rspack-toolchain\\/get-napi-info:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack-toolchain\\/get-napi:rstackjs\\/rspack_toolchain\\/get_napi_info:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack_toolchain\\/get_napi:rstackjs\\/rspack-toolchain\\/get-napi-info:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack_toolchain\\/get_napi:rstackjs\\/rspack_toolchain\\/get_napi_info:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack-toolchain\\/get:rstackjs\\/rspack-toolchain\\/get-napi-info:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack-toolchain\\/get:rstackjs\\/rspack_toolchain\\/get_napi_info:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack_toolchain\\/get:rstackjs\\/rspack-toolchain\\/get-napi-info:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack_toolchain\\/get:rstackjs\\/rspack_toolchain\\/get_napi_info:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack:rstackjs\\/rspack-toolchain\\/get-napi-info:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:rstackjs\\/rspack:rstackjs\\/rspack_toolchain\\/get_napi_info:c0b7f47d0d657adbc4fddb3b3f2b607019004491:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/release-next-rspack.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/slackapi/slack-github-action@v1.25.0",
+   "type": "library",
+   "name": "slackapi/slack-github-action",
+   "version": "v1.25.0",
+   "cpe": "cpe:2.3:a:slackapi\\/slack-github-action:slackapi\\/slack-github-action:v1.25.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/slackapi/slack-github-action@v1.25.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:slackapi\\/slack-github-action:slackapi\\/slack_github_action:v1.25.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:slackapi\\/slack_github_action:slackapi\\/slack-github-action:v1.25.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:slackapi\\/slack_github_action:slackapi\\/slack_github_action:v1.25.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:slackapi\\/slack-github:slackapi\\/slack-github-action:v1.25.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:slackapi\\/slack-github:slackapi\\/slack_github_action:v1.25.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:slackapi\\/slack_github:slackapi\\/slack-github-action:v1.25.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:slackapi\\/slack_github:slackapi\\/slack_github_action:v1.25.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:slackapi\\/slack:slackapi\\/slack-github-action:v1.25.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:slackapi\\/slack:slackapi\\/slack_github_action:v1.25.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/build_and_deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/vercel/next.js@canary#.github/actions/pr-auto-label",
+   "type": "library",
+   "name": "vercel/next.js/.github/actions/pr-auto-label",
+   "version": "canary",
+   "cpe": "cpe:2.3:a:vercel\\/next.js\\/.github\\/actions\\/pr-auto-label:vercel\\/next.js\\/.github\\/actions\\/pr-auto-label:canary:*:*:*:*:*:*:*",
+   "purl": "pkg:github/vercel/next.js@canary#.github/actions/pr-auto-label",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/next.js\\/.github\\/actions\\/pr-auto-label:vercel\\/next.js\\/.github\\/actions\\/pr_auto_label:canary:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/next.js\\/.github\\/actions\\/pr_auto_label:vercel\\/next.js\\/.github\\/actions\\/pr-auto-label:canary:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/next.js\\/.github\\/actions\\/pr_auto_label:vercel\\/next.js\\/.github\\/actions\\/pr_auto_label:canary:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/next.js\\/.github\\/actions\\/pr-auto:vercel\\/next.js\\/.github\\/actions\\/pr-auto-label:canary:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/next.js\\/.github\\/actions\\/pr-auto:vercel\\/next.js\\/.github\\/actions\\/pr_auto_label:canary:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/next.js\\/.github\\/actions\\/pr_auto:vercel\\/next.js\\/.github\\/actions\\/pr-auto-label:canary:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/next.js\\/.github\\/actions\\/pr_auto:vercel\\/next.js\\/.github\\/actions\\/pr_auto_label:canary:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/next.js\\/.github\\/actions\\/pr:vercel\\/next.js\\/.github\\/actions\\/pr-auto-label:canary:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/next.js\\/.github\\/actions\\/pr:vercel\\/next.js\\/.github\\/actions\\/pr_auto_label:canary:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/pull_request_auto_label.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/vercel/setup-turborepo-remote-cache-action@v1.0.0",
+   "type": "library",
+   "name": "vercel/setup-turborepo-remote-cache-action",
+   "version": "v1.0.0",
+   "cpe": "cpe:2.3:a:vercel\\/setup-turborepo-remote-cache-action:vercel\\/setup-turborepo-remote-cache-action:v1.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/vercel/setup-turborepo-remote-cache-action@v1.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup-turborepo-remote-cache-action:vercel\\/setup_turborepo_remote_cache_action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup_turborepo_remote_cache_action:vercel\\/setup-turborepo-remote-cache-action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup_turborepo_remote_cache_action:vercel\\/setup_turborepo_remote_cache_action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup-turborepo-remote-cache:vercel\\/setup-turborepo-remote-cache-action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup-turborepo-remote-cache:vercel\\/setup_turborepo_remote_cache_action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup_turborepo_remote_cache:vercel\\/setup-turborepo-remote-cache-action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup_turborepo_remote_cache:vercel\\/setup_turborepo_remote_cache_action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup-turborepo-remote:vercel\\/setup-turborepo-remote-cache-action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup-turborepo-remote:vercel\\/setup_turborepo_remote_cache_action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup_turborepo_remote:vercel\\/setup-turborepo-remote-cache-action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup_turborepo_remote:vercel\\/setup_turborepo_remote_cache_action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup-turborepo:vercel\\/setup-turborepo-remote-cache-action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup-turborepo:vercel\\/setup_turborepo_remote_cache_action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup_turborepo:vercel\\/setup-turborepo-remote-cache-action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup_turborepo:vercel\\/setup_turborepo_remote_cache_action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup:vercel\\/setup-turborepo-remote-cache-action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:vercel\\/setup:vercel\\/setup_turborepo_remote_cache_action:v1.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/build_and_deploy.yml"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:github/vercel/next.js",
+   "dependsOn": [
+    "pkg:github/CodSpeedHQ/action@v4.12.1",
+    "pkg:github/actions/cache@v5.0.5",
+    "pkg:github/actions/cache@v5.0.5#restore",
+    "pkg:github/actions/cache@v5.0.5#save",
+    "pkg:github/actions/checkout@v6.0.2",
+    "pkg:github/actions/create-github-app-token@v3.2.0",
+    "pkg:github/actions/download-artifact@v8.0.1",
+    "pkg:github/actions/github-script@v9.0.0",
+    "pkg:github/actions/setup-go@v7.0.0",
+    "pkg:github/actions/setup-node@v6.4.0",
+    "pkg:github/actions/upload-artifact@v7.0.1",
+    "pkg:github/ast-grep/action@v1.5.0",
+    "pkg:github/balazsorban44/nissuer@1.10.0",
+    "pkg:github/dessant/lock-threads@v6.0.2",
+    "pkg:github/mmastrac/mmm-matrix@v1",
+    "pkg:github/rstackjs/rspack-toolchain@c0b7f47d0d657adbc4fddb3b3f2b607019004491#download-rspack-binding",
+    "pkg:github/rstackjs/rspack-toolchain@c0b7f47d0d657adbc4fddb3b3f2b607019004491#get-napi-info",
+    "pkg:github/slackapi/slack-github-action@v1.25.0",
+    "pkg:github/vercel/next.js@canary#.github/actions/pr-auto-label",
+    "pkg:github/vercel/setup-turborepo-remote-cache-action@v1.0.0"
+   ]
+  },
+  {
+   "ref": "pkg:github/CodSpeedHQ/action@v4.12.1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/cache@v5.0.5",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/cache@v5.0.5#restore",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/cache@v5.0.5#save",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/checkout@v6.0.2",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/create-github-app-token@v3.2.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/download-artifact@v8.0.1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/github-script@v9.0.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/setup-go@v7.0.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/setup-node@v6.4.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/upload-artifact@v7.0.1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/ast-grep/action@v1.5.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/balazsorban44/nissuer@1.10.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/dessant/lock-threads@v6.0.2",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/mmastrac/mmm-matrix@v1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/rstackjs/rspack-toolchain@c0b7f47d0d657adbc4fddb3b3f2b607019004491#download-rspack-binding",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/rstackjs/rspack-toolchain@c0b7f47d0d657adbc4fddb3b3f2b607019004491#get-napi-info",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/slackapi/slack-github-action@v1.25.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/vercel/next.js@canary#.github/actions/pr-auto-label",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/vercel/setup-turborepo-remote-cache-action@v1.0.0",
+   "dependsOn": []
+  }
+ ]
+}

@@ -1,0 +1,715 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:52674bfa-817b-456f-bd1b-93f98a0e4a8d",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T19:55:05+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:github/pytest-dev/pytest",
+   "type": "application",
+   "name": "github.com/pytest-dev/pytest",
+   "purl": "pkg:github/pytest-dev/pytest"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:github/%24/.github#actions/setup-tox",
+   "type": "library",
+   "name": "$/.github/actions/setup-tox",
+   "version": "UNKNOWN",
+   "cpe": "cpe:2.3:a:\\$\\/.github\\/actions\\/setup-tox:\\$\\/.github\\/actions\\/setup-tox:*:*:*:*:*:*:*:*",
+   "purl": "pkg:github/%24/.github#actions/setup-tox",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\$\\/.github\\/actions\\/setup-tox:\\$\\/.github\\/actions\\/setup_tox:*:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\$\\/.github\\/actions\\/setup_tox:\\$\\/.github\\/actions\\/setup-tox:*:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\$\\/.github\\/actions\\/setup_tox:\\$\\/.github\\/actions\\/setup_tox:*:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\$\\/.github\\/actions\\/setup:\\$\\/.github\\/actions\\/setup-tox:*:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:\\$\\/.github\\/actions\\/setup:\\$\\/.github\\/actions\\/setup_tox:*:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/cache@v6.1.0",
+   "type": "library",
+   "name": "actions/cache",
+   "version": "v6.1.0",
+   "cpe": "cpe:2.3:a:actions\\/cache:actions\\/cache:v6.1.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/cache@v6.1.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/update-plugin-list.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/checkout@v7.0.1",
+   "type": "library",
+   "name": "actions/checkout",
+   "version": "v7.0.1",
+   "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v7.0.1:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/checkout@v7.0.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/download-artifact@v8.0.2",
+   "type": "library",
+   "name": "actions/download-artifact",
+   "version": "v8.0.2",
+   "cpe": "cpe:2.3:a:actions\\/download-artifact:actions\\/download-artifact:v8.0.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/download-artifact@v8.0.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download-artifact:actions\\/download_artifact:v8.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download_artifact:actions\\/download-artifact:v8.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download_artifact:actions\\/download_artifact:v8.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download:actions\\/download-artifact:v8.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download:actions\\/download_artifact:v8.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/setup-python@v7.1.0",
+   "type": "library",
+   "name": "actions/setup-python",
+   "version": "v7.1.0",
+   "cpe": "cpe:2.3:a:actions\\/setup-python:actions\\/setup-python:v7.1.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/setup-python@v7.1.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup-python:actions\\/setup_python:v7.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_python:actions\\/setup-python:v7.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_python:actions\\/setup_python:v7.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-python:v7.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_python:v7.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/test.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/stale@v10.1.0",
+   "type": "library",
+   "name": "actions/stale",
+   "version": "v10.1.0",
+   "cpe": "cpe:2.3:a:actions\\/stale:actions\\/stale:v10.1.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/stale@v10.1.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/stale.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/upload-artifact@v7.0.2",
+   "type": "library",
+   "name": "actions/upload-artifact",
+   "version": "v7.0.2",
+   "cpe": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload-artifact:v7.0.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/upload-artifact@v7.0.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload_artifact:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload-artifact:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload_artifact:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload-artifact:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload_artifact:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5",
+   "type": "library",
+   "name": "codecov/codecov-action",
+   "version": "303a32d7a59b442fa8d48b6a1cc6825c09c847a5",
+   "cpe": "cpe:2.3:a:codecov\\/codecov-action:codecov\\/codecov-action:303a32d7a59b442fa8d48b6a1cc6825c09c847a5:*:*:*:*:*:*:*",
+   "purl": "pkg:github/codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:codecov\\/codecov-action:codecov\\/codecov_action:303a32d7a59b442fa8d48b6a1cc6825c09c847a5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:codecov\\/codecov_action:codecov\\/codecov-action:303a32d7a59b442fa8d48b6a1cc6825c09c847a5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:codecov\\/codecov_action:codecov\\/codecov_action:303a32d7a59b442fa8d48b6a1cc6825c09c847a5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:codecov\\/codecov:codecov\\/codecov-action:303a32d7a59b442fa8d48b6a1cc6825c09c847a5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:codecov\\/codecov:codecov\\/codecov_action:303a32d7a59b442fa8d48b6a1cc6825c09c847a5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/test.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/hynek/build-and-inspect-python-package@v3.0.2",
+   "type": "library",
+   "name": "hynek/build-and-inspect-python-package",
+   "version": "v3.0.2",
+   "cpe": "cpe:2.3:a:hynek\\/build-and-inspect-python-package:hynek\\/build-and-inspect-python-package:v3.0.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/hynek/build-and-inspect-python-package@v3.0.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build-and-inspect-python-package:hynek\\/build_and_inspect_python_package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build_and_inspect_python_package:hynek\\/build-and-inspect-python-package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build_and_inspect_python_package:hynek\\/build_and_inspect_python_package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build-and-inspect-python:hynek\\/build-and-inspect-python-package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build-and-inspect-python:hynek\\/build_and_inspect_python_package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build_and_inspect_python:hynek\\/build-and-inspect-python-package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build_and_inspect_python:hynek\\/build_and_inspect_python_package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build-and-inspect:hynek\\/build-and-inspect-python-package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build-and-inspect:hynek\\/build_and_inspect_python_package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build_and_inspect:hynek\\/build-and-inspect-python-package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build_and_inspect:hynek\\/build_and_inspect_python_package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build-and:hynek\\/build-and-inspect-python-package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build-and:hynek\\/build_and_inspect_python_package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build_and:hynek\\/build-and-inspect-python-package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build_and:hynek\\/build_and_inspect_python_package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build:hynek\\/build-and-inspect-python-package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:hynek\\/build:hynek\\/build_and_inspect_python_package:v3.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1",
+   "type": "library",
+   "name": "peter-evans/create-pull-request",
+   "version": "3ffccacd46053766916f087ce41d627c0b8cf2d1",
+   "cpe": "cpe:2.3:a:peter-evans\\/create-pull-request:peter-evans\\/create-pull-request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*",
+   "purl": "pkg:github/peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:peter-evans\\/create-pull-request:peter_evans\\/create_pull_request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:peter_evans\\/create_pull_request:peter-evans\\/create-pull-request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:peter_evans\\/create_pull_request:peter_evans\\/create_pull_request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:peter-evans\\/create-pull:peter-evans\\/create-pull-request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:peter-evans\\/create-pull:peter_evans\\/create_pull_request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:peter_evans\\/create_pull:peter-evans\\/create-pull-request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:peter_evans\\/create_pull:peter_evans\\/create_pull_request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:peter-evans\\/create:peter-evans\\/create-pull-request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:peter-evans\\/create:peter_evans\\/create_pull_request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:peter_evans\\/create:peter-evans\\/create-pull-request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:peter_evans\\/create:peter_evans\\/create_pull_request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:peter:peter-evans\\/create-pull-request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:peter:peter_evans\\/create_pull_request:3ffccacd46053766916f087ce41d627c0b8cf2d1:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/update-plugin-list.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/pypa/gh-action-pypi-publish@v1.14.3",
+   "type": "library",
+   "name": "pypa/gh-action-pypi-publish",
+   "version": "v1.14.3",
+   "cpe": "cpe:2.3:a:pypa\\/gh-action-pypi-publish:pypa\\/gh-action-pypi-publish:v1.14.3:*:*:*:*:*:*:*",
+   "purl": "pkg:github/pypa/gh-action-pypi-publish@v1.14.3",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pypa\\/gh-action-pypi-publish:pypa\\/gh_action_pypi_publish:v1.14.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pypa\\/gh_action_pypi_publish:pypa\\/gh-action-pypi-publish:v1.14.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pypa\\/gh_action_pypi_publish:pypa\\/gh_action_pypi_publish:v1.14.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pypa\\/gh-action-pypi:pypa\\/gh-action-pypi-publish:v1.14.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pypa\\/gh-action-pypi:pypa\\/gh_action_pypi_publish:v1.14.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pypa\\/gh_action_pypi:pypa\\/gh-action-pypi-publish:v1.14.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pypa\\/gh_action_pypi:pypa\\/gh_action_pypi_publish:v1.14.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pypa\\/gh-action:pypa\\/gh-action-pypi-publish:v1.14.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pypa\\/gh-action:pypa\\/gh_action_pypi_publish:v1.14.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pypa\\/gh_action:pypa\\/gh-action-pypi-publish:v1.14.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pypa\\/gh_action:pypa\\/gh_action_pypi_publish:v1.14.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pypa\\/gh:pypa\\/gh-action-pypi-publish:v1.14.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:pypa\\/gh:pypa\\/gh_action_pypi_publish:v1.14.3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/deploy.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35",
+   "type": "library",
+   "name": "re-actors/alls-green",
+   "version": "b5b5b37504aa4183270bd3d855c52a67f212be35",
+   "cpe": "cpe:2.3:a:re-actors\\/alls-green:re-actors\\/alls-green:b5b5b37504aa4183270bd3d855c52a67f212be35:*:*:*:*:*:*:*",
+   "purl": "pkg:github/re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re-actors\\/alls-green:re_actors\\/alls_green:b5b5b37504aa4183270bd3d855c52a67f212be35:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re_actors\\/alls_green:re-actors\\/alls-green:b5b5b37504aa4183270bd3d855c52a67f212be35:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re_actors\\/alls_green:re_actors\\/alls_green:b5b5b37504aa4183270bd3d855c52a67f212be35:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re-actors\\/alls:re-actors\\/alls-green:b5b5b37504aa4183270bd3d855c52a67f212be35:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re-actors\\/alls:re_actors\\/alls_green:b5b5b37504aa4183270bd3d855c52a67f212be35:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re_actors\\/alls:re-actors\\/alls-green:b5b5b37504aa4183270bd3d855c52a67f212be35:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re_actors\\/alls:re_actors\\/alls_green:b5b5b37504aa4183270bd3d855c52a67f212be35:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re:re-actors\\/alls-green:b5b5b37504aa4183270bd3d855c52a67f212be35:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:re:re_actors\\/alls_green:b5b5b37504aa4183270bd3d855c52a67f212be35:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/test.yml"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:github/pytest-dev/pytest",
+   "dependsOn": [
+    "pkg:github/%24/.github#actions/setup-tox",
+    "pkg:github/actions/cache@v6.1.0",
+    "pkg:github/actions/checkout@v7.0.1",
+    "pkg:github/actions/download-artifact@v8.0.2",
+    "pkg:github/actions/setup-python@v7.1.0",
+    "pkg:github/actions/stale@v10.1.0",
+    "pkg:github/actions/upload-artifact@v7.0.2",
+    "pkg:github/codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5",
+    "pkg:github/hynek/build-and-inspect-python-package@v3.0.2",
+    "pkg:github/peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1",
+    "pkg:github/pypa/gh-action-pypi-publish@v1.14.3",
+    "pkg:github/re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35"
+   ]
+  },
+  {
+   "ref": "pkg:github/%24/.github#actions/setup-tox",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/cache@v6.1.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/checkout@v7.0.1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/download-artifact@v8.0.2",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/setup-python@v7.1.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/stale@v10.1.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/upload-artifact@v7.0.2",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/hynek/build-and-inspect-python-package@v3.0.2",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/pypa/gh-action-pypi-publish@v1.14.3",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/re-actors/alls-green@b5b5b37504aa4183270bd3d855c52a67f212be35",
+   "dependsOn": []
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:8d02d83c-353d-467c-b8c3-9acd533749c5",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T19:54:55+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:github/yargs/yargs",
+   "type": "application",
+   "name": "github.com/yargs/yargs",
+   "purl": "pkg:github/yargs/yargs"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:github/actions/checkout@v7.0.1",
+   "type": "library",
+   "name": "actions/checkout",
+   "version": "v7.0.1",
+   "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v7.0.1:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/checkout@v7.0.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/ci.yaml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/setup-node@v7.1.0",
+   "type": "library",
+   "name": "actions/setup-node",
+   "version": "v7.1.0",
+   "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:v7.1.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/setup-node@v7.1.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:v7.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:v7.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:v7.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:v7.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:v7.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/ci.yaml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/denoland/setup-deno@v2.0.5",
+   "type": "library",
+   "name": "denoland/setup-deno",
+   "version": "v2.0.5",
+   "cpe": "cpe:2.3:a:denoland\\/setup-deno:denoland\\/setup-deno:v2.0.5:*:*:*:*:*:*:*",
+   "purl": "pkg:github/denoland/setup-deno@v2.0.5",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:denoland\\/setup-deno:denoland\\/setup_deno:v2.0.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:denoland\\/setup_deno:denoland\\/setup-deno:v2.0.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:denoland\\/setup_deno:denoland\\/setup_deno:v2.0.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:denoland\\/setup:denoland\\/setup-deno:v2.0.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:denoland\\/setup:denoland\\/setup_deno:v2.0.5:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/ci.yaml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/googleapis/release-please-action@v5.0.0",
+   "type": "library",
+   "name": "googleapis/release-please-action",
+   "version": "v5.0.0",
+   "cpe": "cpe:2.3:a:googleapis\\/release-please-action:googleapis\\/release-please-action:v5.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/googleapis/release-please-action@v5.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:googleapis\\/release-please-action:googleapis\\/release_please_action:v5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:googleapis\\/release_please_action:googleapis\\/release-please-action:v5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:googleapis\\/release_please_action:googleapis\\/release_please_action:v5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:googleapis\\/release-please:googleapis\\/release-please-action:v5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:googleapis\\/release-please:googleapis\\/release_please_action:v5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:googleapis\\/release_please:googleapis\\/release-please-action:v5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:googleapis\\/release_please:googleapis\\/release_please_action:v5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:googleapis\\/release:googleapis\\/release-please-action:v5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:googleapis\\/release:googleapis\\/release_please_action:v5.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/release-please.yml"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:github/yargs/yargs",
+   "dependsOn": [
+    "pkg:github/actions/checkout@v7.0.1",
+    "pkg:github/actions/setup-node@v7.1.0",
+    "pkg:github/denoland/setup-deno@v2.0.5",
+    "pkg:github/googleapis/release-please-action@v5.0.0"
+   ]
+  },
+  {
+   "ref": "pkg:github/actions/checkout@v7.0.1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/setup-node@v7.1.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/denoland/setup-deno@v2.0.5",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/googleapis/release-please-action@v5.0.0",
+   "dependsOn": []
+  }
+ ]
+}

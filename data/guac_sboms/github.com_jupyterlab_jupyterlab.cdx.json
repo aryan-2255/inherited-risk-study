@@ -1,0 +1,2243 @@
+{
+ "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:858eedd4-0869-48dd-a82e-c67d404062ea",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-13T19:55:16+05:30",
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "author": "anchore",
+     "name": "syft",
+     "version": "1.57.2"
+    }
+   ]
+  },
+  "component": {
+   "bom-ref": "pkg:github/jupyterlab/jupyterlab",
+   "type": "application",
+   "name": "github.com/jupyterlab/jupyterlab",
+   "purl": "pkg:github/jupyterlab/jupyterlab"
+  }
+ },
+ "components": [
+  {
+   "bom-ref": "pkg:github/actions/cache@v5",
+   "type": "library",
+   "name": "actions/cache",
+   "version": "v5",
+   "cpe": "cpe:2.3:a:actions\\/cache:actions\\/cache:v5:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/cache@v5",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/galata.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/checkout@v6",
+   "type": "library",
+   "name": "actions/checkout",
+   "version": "v6",
+   "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v6:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/checkout@v6",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/check-external-links.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/checkout@v7.0.1",
+   "type": "library",
+   "name": "actions/checkout",
+   "version": "v7.0.1",
+   "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v7.0.1:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/checkout@v7.0.1",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/license-header.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/create-github-app-token@v3.3.0",
+   "type": "library",
+   "name": "actions/create-github-app-token",
+   "version": "v3.3.0",
+   "cpe": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create-github-app-token:v3.3.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/create-github-app-token@v3.3.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create-github-app-token:actions\\/create_github_app_token:v3.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create-github-app-token:v3.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github_app_token:actions\\/create_github_app_token:v3.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create-github-app-token:v3.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create-github-app:actions\\/create_github_app_token:v3.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create-github-app-token:v3.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github_app:actions\\/create_github_app_token:v3.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create-github:actions\\/create-github-app-token:v3.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create-github:actions\\/create_github_app_token:v3.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github:actions\\/create-github-app-token:v3.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create_github:actions\\/create_github_app_token:v3.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create:actions\\/create-github-app-token:v3.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/create:actions\\/create_github_app_token:v3.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/publish-changelog.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/download-artifact@v8.0.2",
+   "type": "library",
+   "name": "actions/download-artifact",
+   "version": "v8.0.2",
+   "cpe": "cpe:2.3:a:actions\\/download-artifact:actions\\/download-artifact:v8.0.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/download-artifact@v8.0.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download-artifact:actions\\/download_artifact:v8.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download_artifact:actions\\/download-artifact:v8.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download_artifact:actions\\/download_artifact:v8.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download:actions\\/download-artifact:v8.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/download:actions\\/download_artifact:v8.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/galata-flakiness-report.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/github-script@v9.0.0",
+   "type": "library",
+   "name": "actions/github-script",
+   "version": "v9.0.0",
+   "cpe": "cpe:2.3:a:actions\\/github-script:actions\\/github-script:v9.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/github-script@v9.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github-script:actions\\/github_script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github_script:actions\\/github-script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github_script:actions\\/github_script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github:actions\\/github-script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/github:actions\\/github_script:v9.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/galata-flakiness-report.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/labeler@v7.0.0",
+   "type": "library",
+   "name": "actions/labeler",
+   "version": "v7.0.0",
+   "cpe": "cpe:2.3:a:actions\\/labeler:actions\\/labeler:v7.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/labeler@v7.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/labeler.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/setup-python@v7.0.0",
+   "type": "library",
+   "name": "actions/setup-python",
+   "version": "v7.0.0",
+   "cpe": "cpe:2.3:a:actions\\/setup-python:actions\\/setup-python:v7.0.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/setup-python@v7.0.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup-python:actions\\/setup_python:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_python:actions\\/setup-python:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup_python:actions\\/setup_python:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup-python:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/setup:actions\\/setup_python:v7.0.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/pr-title-spell-check.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/stale@v10",
+   "type": "library",
+   "name": "actions/stale",
+   "version": "v10",
+   "cpe": "cpe:2.3:a:actions\\/stale:actions\\/stale:v10:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/stale@v10",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/answered.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/upload-artifact@v7",
+   "type": "library",
+   "name": "actions/upload-artifact",
+   "version": "v7",
+   "cpe": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload-artifact:v7:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/upload-artifact@v7",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload_artifact:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload-artifact:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload_artifact:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload-artifact:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload_artifact:v7:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/galata.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/upload-artifact@v7.0.2",
+   "type": "library",
+   "name": "actions/upload-artifact",
+   "version": "v7.0.2",
+   "cpe": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload-artifact:v7.0.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/upload-artifact@v7.0.2",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload_artifact:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload-artifact:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload_artifact:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload-artifact:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload_artifact:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/check-release.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/actions/upload-artifact@v7.0.2#merge",
+   "type": "library",
+   "name": "actions/upload-artifact/merge",
+   "version": "v7.0.2",
+   "cpe": "cpe:2.3:a:actions\\/upload-artifact\\/merge:actions\\/upload-artifact\\/merge:v7.0.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/actions/upload-artifact@v7.0.2#merge",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload-artifact\\/merge:actions\\/upload_artifact\\/merge:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact\\/merge:actions\\/upload-artifact\\/merge:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload_artifact\\/merge:actions\\/upload_artifact\\/merge:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload-artifact\\/merge:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:actions\\/upload:actions\\/upload_artifact\\/merge:v7.0.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/galata.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/apache/skywalking-eyes@v0.9.0#header",
+   "type": "library",
+   "name": "apache/skywalking-eyes/header",
+   "version": "v0.9.0",
+   "cpe": "cpe:2.3:a:apache\\/skywalking-eyes\\/header:apache\\/skywalking-eyes\\/header:v0.9.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/apache/skywalking-eyes@v0.9.0#header",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:apache\\/skywalking-eyes\\/header:apache\\/skywalking_eyes\\/header:v0.9.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:apache\\/skywalking_eyes\\/header:apache\\/skywalking-eyes\\/header:v0.9.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:apache\\/skywalking_eyes\\/header:apache\\/skywalking_eyes\\/header:v0.9.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:apache\\/skywalking:apache\\/skywalking-eyes\\/header:v0.9.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:apache\\/skywalking:apache\\/skywalking_eyes\\/header:v0.9.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/license-header.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/astral-sh/setup-uv@v10.3.0",
+   "type": "library",
+   "name": "astral-sh/setup-uv",
+   "version": "v10.3.0",
+   "cpe": "cpe:2.3:a:astral-sh\\/setup-uv:astral-sh\\/setup-uv:v10.3.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/astral-sh/setup-uv@v10.3.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:astral-sh\\/setup-uv:astral_sh\\/setup_uv:v10.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:astral_sh\\/setup_uv:astral-sh\\/setup-uv:v10.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:astral_sh\\/setup_uv:astral_sh\\/setup_uv:v10.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:astral-sh\\/setup:astral-sh\\/setup-uv:v10.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:astral-sh\\/setup:astral_sh\\/setup_uv:v10.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:astral_sh\\/setup:astral-sh\\/setup-uv:v10.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:astral_sh\\/setup:astral_sh\\/setup_uv:v10.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:astral:astral-sh\\/setup-uv:v10.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:astral:astral_sh\\/setup_uv:v10.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/zizmor.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/dessant/lock-threads@v6",
+   "type": "library",
+   "name": "dessant/lock-threads",
+   "version": "v6",
+   "cpe": "cpe:2.3:a:dessant\\/lock-threads:dessant\\/lock-threads:v6:*:*:*:*:*:*:*",
+   "purl": "pkg:github/dessant/lock-threads@v6",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock-threads:dessant\\/lock_threads:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock_threads:dessant\\/lock-threads:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock_threads:dessant\\/lock_threads:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock:dessant\\/lock-threads:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:dessant\\/lock:dessant\\/lock_threads:v6:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/lock.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/github/codeql-action@v3#analyze",
+   "type": "library",
+   "name": "github/codeql-action/analyze",
+   "version": "v3",
+   "cpe": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql-action\\/analyze:v3:*:*:*:*:*:*:*",
+   "purl": "pkg:github/github/codeql-action@v3#analyze",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql_action\\/analyze:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql-action\\/analyze:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql_action\\/analyze:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/analyze:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/analyze:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/codeql-analysis.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/github/codeql-action@v3#autobuild",
+   "type": "library",
+   "name": "github/codeql-action/autobuild",
+   "version": "v3",
+   "cpe": "cpe:2.3:a:github\\/codeql-action\\/autobuild:github\\/codeql-action\\/autobuild:v3:*:*:*:*:*:*:*",
+   "purl": "pkg:github/github/codeql-action@v3#autobuild",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql-action\\/autobuild:github\\/codeql_action\\/autobuild:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql_action\\/autobuild:github\\/codeql-action\\/autobuild:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql_action\\/autobuild:github\\/codeql_action\\/autobuild:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/autobuild:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/autobuild:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/codeql-analysis.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/github/codeql-action@v3#init",
+   "type": "library",
+   "name": "github/codeql-action/init",
+   "version": "v3",
+   "cpe": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql-action\\/init:v3:*:*:*:*:*:*:*",
+   "purl": "pkg:github/github/codeql-action@v3#init",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql_action\\/init:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql-action\\/init:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql_action\\/init:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/init:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/init:v3:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/codeql-analysis.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/github/codeql-action@v4.39.0#upload-sarif",
+   "type": "library",
+   "name": "github/codeql-action/upload-sarif",
+   "version": "v4.39.0",
+   "cpe": "cpe:2.3:a:github\\/codeql-action\\/upload-sarif:github\\/codeql-action\\/upload-sarif:v4.39.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/github/codeql-action@v4.39.0#upload-sarif",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql-action\\/upload-sarif:github\\/codeql_action\\/upload_sarif:v4.39.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql_action\\/upload_sarif:github\\/codeql-action\\/upload-sarif:v4.39.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql_action\\/upload_sarif:github\\/codeql_action\\/upload_sarif:v4.39.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql-action\\/upload:github\\/codeql-action\\/upload-sarif:v4.39.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql-action\\/upload:github\\/codeql_action\\/upload_sarif:v4.39.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql_action\\/upload:github\\/codeql-action\\/upload-sarif:v4.39.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql_action\\/upload:github\\/codeql_action\\/upload_sarif:v4.39.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/upload-sarif:v4.39.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/upload_sarif:v4.39.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/zizmor.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/check-release",
+   "type": "library",
+   "name": "jupyter-server/jupyter_releaser/.github/actions/check-release",
+   "version": "v1.12.2",
+   "cpe": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/check-release:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/check-release",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/check-release:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/check-release:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/check_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/check-release:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/check-release:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/check-release:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/check_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/check_release:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/check_release:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/check_release:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/check_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/check:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/check:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/check:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/check_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/check:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/check:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/check:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/check_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/check:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/check:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/check:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/check_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/check_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/check_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/check-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/check_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/check-release.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/finalize-release",
+   "type": "library",
+   "name": "jupyter-server/jupyter_releaser/.github/actions/finalize-release",
+   "version": "v1.12.2",
+   "cpe": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/finalize-release:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/finalize-release",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/finalize-release:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/finalize-release:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/finalize_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/finalize-release:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/finalize-release:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/finalize-release:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/finalize_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/finalize_release:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/finalize_release:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/finalize_release:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/finalize_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/finalize:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/finalize:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/finalize:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/finalize_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/finalize:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/finalize:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/finalize:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/finalize_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/finalize:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/finalize:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/finalize:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/finalize_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/finalize_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/finalize_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/finalize-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/finalize_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/publish-release.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/populate-release",
+   "type": "library",
+   "name": "jupyter-server/jupyter_releaser/.github/actions/populate-release",
+   "version": "v1.12.2",
+   "cpe": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/populate-release:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/populate-release",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/populate-release:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/populate-release:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/populate_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/populate-release:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/populate-release:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/populate-release:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/populate_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/populate_release:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/populate_release:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/populate_release:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/populate_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/populate:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/populate:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/populate:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/populate_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/populate:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/populate:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/populate:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/populate_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/populate:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/populate:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/populate:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/populate_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/populate_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/populate_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/populate-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/populate_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/publish-release.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/prep-release",
+   "type": "library",
+   "name": "jupyter-server/jupyter_releaser/.github/actions/prep-release",
+   "version": "v1.12.2",
+   "cpe": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/prep-release:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/prep-release",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/prep-release:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/prep-release:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/prep_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/prep-release:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/prep-release:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/prep-release:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/prep_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/prep_release:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/prep_release:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/prep_release:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/prep_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/prep:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/prep:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/prep:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/prep_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/prep:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/prep:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/prep:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/prep_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/prep:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/prep:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/prep:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/prep_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/prep_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/prep_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/prep-release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/prep_release:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/prep-release.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/publish-changelog",
+   "type": "library",
+   "name": "jupyter-server/jupyter_releaser/.github/actions/publish-changelog",
+   "version": "v1.12.2",
+   "cpe": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/publish-changelog:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*",
+   "purl": "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/publish-changelog",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/publish-changelog:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/publish-changelog:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/publish_changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/publish-changelog:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/publish-changelog:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/publish-changelog:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/publish_changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/publish_changelog:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/publish_changelog:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/publish_changelog:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/publish_changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/publish:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/publish:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/publish:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/publish_changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/publish:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/publish:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/publish:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/publish_changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/publish:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/publish:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/publish:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/publish_changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter-server\\/jupyter:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/publish_changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter_server\\/jupyter:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/publish_changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter:jupyter-server\\/jupyter-releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter:jupyter-server\\/jupyter_releaser\\/.github\\/actions\\/publish-changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyter:jupyter_server\\/jupyter_releaser\\/.github\\/actions\\/publish_changelog:v1.12.2:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/publish-changelog.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/base-setup",
+   "type": "library",
+   "name": "jupyterlab/maintainer-tools/.github/actions/base-setup",
+   "version": "v1.3.0",
+   "cpe": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/base-setup:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/base-setup:v1.3.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/base-setup",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/base-setup:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/base_setup:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/base_setup:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/base-setup:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/base_setup:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/base_setup:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/base:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/base-setup:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/base:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/base_setup:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/base:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/base-setup:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/base:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/base_setup:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/base-setup:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/base_setup:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/check-external-links.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/check-links",
+   "type": "library",
+   "name": "jupyterlab/maintainer-tools/.github/actions/check-links",
+   "version": "v1.3.0",
+   "cpe": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/check-links:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/check-links:v1.3.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/check-links",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/check-links:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/check_links:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/check_links:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/check-links:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/check_links:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/check_links:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/check:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/check-links:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/check:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/check_links:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/check:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/check-links:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/check:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/check_links:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/check-links:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/check_links:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/check-external-links.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/enforce-label",
+   "type": "library",
+   "name": "jupyterlab/maintainer-tools/.github/actions/enforce-label",
+   "version": "v1.3.0",
+   "cpe": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/enforce-label:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/enforce-label:v1.3.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/enforce-label",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/enforce-label:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/enforce_label:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/enforce_label:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/enforce-label:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/enforce_label:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/enforce_label:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/enforce:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/enforce-label:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/enforce:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/enforce_label:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/enforce:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/enforce-label:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/enforce:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/enforce_label:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/enforce-label:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/enforce_label:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/enforce-label.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/inline-playwright-report",
+   "type": "library",
+   "name": "jupyterlab/maintainer-tools/.github/actions/inline-playwright-report",
+   "version": "v1.3.0",
+   "cpe": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/inline-playwright-report:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/inline-playwright-report:v1.3.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/inline-playwright-report",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/inline-playwright-report:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/inline_playwright_report:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/inline_playwright_report:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/inline-playwright-report:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/inline_playwright_report:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/inline_playwright_report:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/inline-playwright:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/inline-playwright-report:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/inline-playwright:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/inline_playwright_report:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/inline_playwright:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/inline-playwright-report:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/inline_playwright:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/inline_playwright_report:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/inline:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/inline-playwright-report:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/inline:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/inline_playwright_report:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/inline:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/inline-playwright-report:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/inline:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/inline_playwright_report:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/inline-playwright-report:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/inline_playwright_report:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/galata.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/ui-test-report-comment",
+   "type": "library",
+   "name": "jupyterlab/maintainer-tools/.github/actions/ui-test-report-comment",
+   "version": "v1.3.0",
+   "cpe": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui-test-report-comment:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui-test-report-comment:v1.3.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/ui-test-report-comment",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui-test-report-comment:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui_test_report_comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui_test_report_comment:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui-test-report-comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui_test_report_comment:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui_test_report_comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui-test-report:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui-test-report-comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui-test-report:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui_test_report_comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui_test_report:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui-test-report-comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui_test_report:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui_test_report_comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui-test:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui-test-report-comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui-test:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui_test_report_comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui_test:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui-test-report-comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui_test:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui_test_report_comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui-test-report-comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui_test_report_comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui-test-report-comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui_test_report_comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/ui-test-report-comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/ui_test_report_comment:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/galata-pr-comment.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/update-snapshots",
+   "type": "library",
+   "name": "jupyterlab/maintainer-tools/.github/actions/update-snapshots",
+   "version": "v1.3.0",
+   "cpe": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots:v1.3.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/update-snapshots",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/galata-update.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/update-snapshots-checkout",
+   "type": "library",
+   "name": "jupyterlab/maintainer-tools/.github/actions/update-snapshots-checkout",
+   "version": "v1.3.0",
+   "cpe": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots-checkout:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots-checkout:v1.3.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/update-snapshots-checkout",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots-checkout:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots_checkout:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots_checkout:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots-checkout:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots_checkout:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots_checkout:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots-checkout:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots_checkout:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots-checkout:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots_checkout:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots-checkout:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots_checkout:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots-checkout:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots_checkout:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer:jupyterlab\\/maintainer-tools\\/.github\\/actions\\/update-snapshots-checkout:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:jupyterlab\\/maintainer:jupyterlab\\/maintainer_tools\\/.github\\/actions\\/update_snapshots_checkout:v1.3.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/galata-update.yml"
+    }
+   ]
+  },
+  {
+   "bom-ref": "pkg:github/toshimaru/auto-author-assign@v3.1.0",
+   "type": "library",
+   "name": "toshimaru/auto-author-assign",
+   "version": "v3.1.0",
+   "cpe": "cpe:2.3:a:toshimaru\\/auto-author-assign:toshimaru\\/auto-author-assign:v3.1.0:*:*:*:*:*:*:*",
+   "purl": "pkg:github/toshimaru/auto-author-assign@v3.1.0",
+   "properties": [
+    {
+     "name": "syft:package:foundBy",
+     "value": "github-actions-usage-cataloger"
+    },
+    {
+     "name": "syft:package:type",
+     "value": "github-action"
+    },
+    {
+     "name": "syft:package:metadataType",
+     "value": "github-actions-use-statement"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:toshimaru\\/auto-author-assign:toshimaru\\/auto_author_assign:v3.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:toshimaru\\/auto_author_assign:toshimaru\\/auto-author-assign:v3.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:toshimaru\\/auto_author_assign:toshimaru\\/auto_author_assign:v3.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:toshimaru\\/auto-author:toshimaru\\/auto-author-assign:v3.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:toshimaru\\/auto-author:toshimaru\\/auto_author_assign:v3.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:toshimaru\\/auto_author:toshimaru\\/auto-author-assign:v3.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:toshimaru\\/auto_author:toshimaru\\/auto_author_assign:v3.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:toshimaru\\/auto:toshimaru\\/auto-author-assign:v3.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:cpe23",
+     "value": "cpe:2.3:a:toshimaru\\/auto:toshimaru\\/auto_author_assign:v3.1.0:*:*:*:*:*:*:*"
+    },
+    {
+     "name": "syft:location:0:path",
+     "value": "/.github/workflows/auto_author_assign.yml"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:github/jupyterlab/jupyterlab",
+   "dependsOn": [
+    "pkg:github/actions/cache@v5",
+    "pkg:github/actions/checkout@v6",
+    "pkg:github/actions/checkout@v7.0.1",
+    "pkg:github/actions/create-github-app-token@v3.3.0",
+    "pkg:github/actions/download-artifact@v8.0.2",
+    "pkg:github/actions/github-script@v9.0.0",
+    "pkg:github/actions/labeler@v7.0.0",
+    "pkg:github/actions/setup-python@v7.0.0",
+    "pkg:github/actions/stale@v10",
+    "pkg:github/actions/upload-artifact@v7",
+    "pkg:github/actions/upload-artifact@v7.0.2",
+    "pkg:github/actions/upload-artifact@v7.0.2#merge",
+    "pkg:github/apache/skywalking-eyes@v0.9.0#header",
+    "pkg:github/astral-sh/setup-uv@v10.3.0",
+    "pkg:github/dessant/lock-threads@v6",
+    "pkg:github/github/codeql-action@v3#analyze",
+    "pkg:github/github/codeql-action@v3#autobuild",
+    "pkg:github/github/codeql-action@v3#init",
+    "pkg:github/github/codeql-action@v4.39.0#upload-sarif",
+    "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/check-release",
+    "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/finalize-release",
+    "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/populate-release",
+    "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/prep-release",
+    "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/publish-changelog",
+    "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/base-setup",
+    "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/check-links",
+    "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/enforce-label",
+    "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/inline-playwright-report",
+    "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/ui-test-report-comment",
+    "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/update-snapshots",
+    "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/update-snapshots-checkout",
+    "pkg:github/toshimaru/auto-author-assign@v3.1.0"
+   ]
+  },
+  {
+   "ref": "pkg:github/actions/cache@v5",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/checkout@v6",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/checkout@v7.0.1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/create-github-app-token@v3.3.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/download-artifact@v8.0.2",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/github-script@v9.0.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/labeler@v7.0.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/setup-python@v7.0.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/stale@v10",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/upload-artifact@v7",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/upload-artifact@v7.0.2",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/actions/upload-artifact@v7.0.2#merge",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/apache/skywalking-eyes@v0.9.0#header",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/astral-sh/setup-uv@v10.3.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/dessant/lock-threads@v6",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/github/codeql-action@v3#analyze",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/github/codeql-action@v3#autobuild",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/github/codeql-action@v3#init",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/github/codeql-action@v4.39.0#upload-sarif",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/check-release",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/finalize-release",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/populate-release",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/prep-release",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/jupyter-server/jupyter_releaser@v1.12.2#.github/actions/publish-changelog",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/base-setup",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/check-links",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/enforce-label",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/inline-playwright-report",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/ui-test-report-comment",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/update-snapshots",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/jupyterlab/maintainer-tools@v1.3.0#.github/actions/update-snapshots-checkout",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:github/toshimaru/auto-author-assign@v3.1.0",
+   "dependsOn": []
+  }
+ ]
+}
