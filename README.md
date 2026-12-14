@@ -107,10 +107,20 @@ The npm gap has one cause. The maintainer of `get-intrinsic` keeps its `latest` 
 113 of the 595 dependency repos have no published Scorecard result (131 before the name fixes below). I ran the Scorecard CLI myself on a sample of them, on the 5 repos whose published result looked like it was from 2022, and on 5 recent ones as a control ([results/fresh_scores.md](results/fresh_scores.md)). The sample was drawn before the name fix, so 2 of its 9 "missing" repos (`BridgeAR/safe-stable-stringify`, `ChALkeR/safer-buffer`) do have a published result:
 
 - **Missing ones are not worse.** Of the 9 missing repos that could be scanned, 2 score below 4, 4 between 4 and 7, and 3 at 7 or more. Among the repos that do have a result, it is 39%, 46% and 16%. 4 of the 9 were created in 2024 or later, and most of the others are small repos with few stars, the kind the weekly Scorecard run tends not to cover. 9 is a small sample, but it does not look like missing data hides a pile of weak packages.
-- **Some "missing" data is a wrong link.** The tenth repo in the sample, `github.com/sponsors/julian`, is a GitHub Sponsors page, not a repo. deps.dev gives it as the source of `rpds-py`, and `github.com/sponsors/gaborbernat` as the source of `virtualenv`. Both packages list the right repo under `Source` on PyPI, but deps.dev took the `Funding` link instead. The same problem is already reported for another package in [deps.dev#220](https://github.com/google/deps.dev/issues/220).
+- **Some "missing" data is a wrong link.** The tenth repo in the sample, `github.com/sponsors/julian`, is a GitHub Sponsors page, not a repo. deps.dev gives it as the source of `rpds-py`, and `github.com/sponsors/gaborbernat` as the source of `virtualenv`. Both packages list the right repo under `Source` on PyPI, but deps.dev took the `Funding` link instead. The same problem is already reported for another package in [deps.dev#220](https://github.com/google/deps.dev/issues/220). `collect.py` now skips Sponsors links, so both packages point to their real repos.
 - **Old results were mostly a name problem, not drift.** An earlier version of this README said the 2022 results moved by up to 3 points when rescanned. For 4 of those 5 repos a current result exists under another spelling of the name, and the fresh scans are within a point of it (for example `microsoft/tslib` gives 5.5 from 2022, `Microsoft/tslib` gives 8.1 from 30 Nov 2026, the fresh scan 8.5). Only `glyph/automat` has nothing newer than 2022. The recent ones moved by 1.1 points at most. Results more than a year old should still be flagged, but first the name has to be right.
 
-**Correction, 14 Dec 2026.** deps.dev gives repo ids in lowercase, and the first collection asked the Scorecard API with them. The API is case sensitive and returns an old result, or none, for the wrong spelling. Other applicants found this before me: ossf/wg-bear#69 fixed it in its own scripts, and ossf/wg-bear#101 checked the whole package to repo link and showed that the spelling in the package's own registry entry fixes every case. `scripts/fix_scorecard_case.py` now asks for each repo as written in lowercase, as deps.dev or the workflow file spells it, as the npm or PyPI entry spells it, and as GitHub names it today, and keeps the newest result; `collect.py` does the same. The registry spelling is what finally gave `Microsoft/tslib` its current result (8.1 from 30 Nov 2026 instead of 5.5 from 2022). Following #101, the script also skips GitHub Sponsors pages that deps.dev lists as a source repo: `virtualenv` was linked to `github.com/sponsors/gaborbernat` and `rpds-py` to `github.com/sponsors/julian`, and both now point to their real repos. Together this took coverage from 882 (72%) to 930 (76%) of dependency edges, and the headline numbers did not change.
+**Correction, 14 Dec 2026.** deps.dev gives repo ids in lowercase, and the first collection asked the Scorecard API with them. The API is case sensitive and returns an old result, or none, for the wrong spelling. Other applicants found this before me: ossf/wg-bear#69 fixed it in its own scripts, and ossf/wg-bear#101 checked the whole package to repo link and showed that the spelling in the package's own registry entry fixes every case. `scripts/fix_scorecard_case.py` now asks for each repo as written in lowercase, as deps.dev or the workflow file spells it, as the npm or PyPI entry spells it, and as GitHub names it today, and keeps the newest result; `collect.py` does the same. The registry spelling is what finally gave `Microsoft/tslib` its current result (8.1 from 30 Nov 2026 instead of 5.5 from 2022). The script also skips the GitHub Sponsors links noted above (#101 found the same pattern), so `virtualenv` and `rpds-py` now point to their real repos. Together this took coverage from 882 (72%) to 930 (76%) of dependency edges, and the headline numbers did not change.
+
+### Package to repository link (npm)
+
+Every Scorecard number depends on the package being linked to the right repo. ossf/wg-bear#101 checks a link at the commit a release was built from, which npm records as `gitHead`. `scripts/check_links.py` runs that check on the npm part of this sample ([results/links.md](results/links.md)):
+
+- 751 npm package versions. 571 record a `gitHead`, and for 568 of them the commit is in the linked repo.
+- For 3 (`find-my-way` 9.10.2, `lines-and-columns` 1.2.4, `pstree.remy` 1.1.8) the commit is not in the repo history at all, which I checked by hand. The release was built from a commit that was never pushed, so the scored repo is not exactly what was published. `lines-and-columns` is also in #101's list.
+- 178 record no commit, so their link can only be checked at HEAD, and 2 have no repo link.
+
+So for the well known packages in this sample the npm links hold up. The bigger mapping errors #101 found (for example `typescript` built from a different repo) are not in this sample.
 
 ## deps.dev is stopping new dependency graphs
 
@@ -177,6 +187,7 @@ uv run scripts/crosscheck_syft.py   # deps.dev against a real install, needs npm
 GITHUB_AUTH_TOKEN=$(gh auth token) uv run scripts/fresh_scores.py   # needs the scorecard CLI
 uv run scripts/action_versions.py   # pinned action versions against advisory ranges
 uv run scripts/guac_actions.py      # actions through GUAC, needs Docker
+GITHUB_TOKEN=$(gh auth token) uv run scripts/check_links.py   # npm package to repo links at the published commit
 ```
 
 `data/raw` holds every API answer from the run above, so `analyze.py` gives the same tables without going online.
@@ -190,6 +201,7 @@ uv run scripts/guac_actions.py      # actions through GUAC, needs Docker
 | `scripts/analyze.py` | Turns the dataset into the main tables |
 | `scripts/deeper.py`, `lockfiles.py`, `crosscheck_syft.py`, `fresh_scores.py` | The checks in "Checking the method" |
 | `scripts/action_versions.py`, `guac_actions.py` | The checks in "GitHub Actions in GUAC and OSV" |
+| `scripts/check_links.py` | Checks each npm package to repo link at the commit the release was built from |
 | `scripts/fix_scorecard_case.py` | Redoes the Scorecard lookups with each repo's real name (see the correction under "Missing and old Scorecard data") |
 | `data/` | The dataset and the cached API answers |
 | `results/` | `summary.md`, per-package numbers, the weak action jobs, and one file per check |
