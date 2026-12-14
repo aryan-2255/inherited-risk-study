@@ -13,39 +13,41 @@ Roots: 40 packages, 39 with a GitHub source repo, 18 well scored.
 
 ## Question 2: do well scored projects inherit risk?
 
+Each cell is the share of the well scored roots, with its 95% Wilson interval.
+
 | | Package dependencies | Workflow actions (third party) |
 |---|---|---|
-| Roots with at least one weak one | 61% | 44% |
-| Roots with at least one with a known advisory | 0% | 50% |
-| Roots with at least one with no Scorecard data | 72% | |
-| Roots that use any third party action | | 94% |
+| Roots with at least one weak one | 61% (39% to 80%) | 44% (25% to 66%) |
+| Roots with at least one with a known advisory | 0% (0% to 18%) | 50% (29% to 71%) |
+| Roots with at least one with no Scorecard data | 72% (49% to 88%) | |
+| Roots that use any third party action | | 94% (74% to 99%) |
 
 For actions the advisory column counts any advisory ever filed for the action, not only ones that hit the pinned version. See the pinning section.
 
 ## Question 1: which Scorecard checks fail most often
 
-Share of repos where the check scores 0 to 4, among repos where the check applies.
+Share of repos where the check scores 0 to 4, among repos where the check applies, with its 95% Wilson interval. Each repo counts once, however many packages come from it.
 
 | Check | Package dependency repos | Action repos |
 |---|---|---|
-| CII-Best-Practices | 96% of 268 | 100% of 52 |
-| Branch-Protection | 90% of 187 | 59% of 32 |
-| Fuzzing | 79% of 268 | 100% of 52 |
-| SAST | 70% of 263 | 43% of 49 |
-| Pinned-Dependencies | 63% of 236 | 58% of 52 |
-| Signed-Releases | 62% of 40 | 0% of 1 |
-| Code-Review | 62% of 266 | 33% of 51 |
-| Token-Permissions | 56% of 235 | 67% of 52 |
-| Maintained | 49% of 268 | 42% of 52 |
-| Security-Policy | 38% of 268 | 44% of 52 |
-| CI-Tests | 26% of 34 | 0% of 3 |
-| Vulnerabilities | 25% of 36 | 33% of 3 |
-| Dependency-Update-Tool | 6% of 36 | 0% of 3 |
-| License | 1% of 268 | 0% of 52 |
-| Binary-Artifacts | 1% of 268 | 0% of 52 |
-| Contributors | 0% of 34 | 0% of 3 |
-| Dangerous-Workflow | 0% of 235 | 0% of 52 |
-| Packaging | 0% of 70 | 0% of 8 |
+| CII-Best-Practices | 96% (93% to 98%) of 268 | 100% (93% to 100%) of 52 |
+| Branch-Protection | 90% (85% to 94%) of 187 | 59% (42% to 74%) of 32 |
+| Fuzzing | 79% (74% to 84%) of 268 | 100% (93% to 100%) of 52 |
+| SAST | 70% (64% to 75%) of 263 | 43% (30% to 57%) of 49 |
+| Pinned-Dependencies | 63% (56% to 69%) of 236 | 58% (44% to 70%) of 52 |
+| Signed-Releases | 62% (47% to 76%) of 40 | 0% (0% to 79%) of 1 |
+| Code-Review | 62% (56% to 68%) of 266 | 33% (22% to 47%) of 51 |
+| Token-Permissions | 56% (49% to 62%) of 235 | 67% (54% to 78%) of 52 |
+| Maintained | 49% (43% to 54%) of 268 | 42% (30% to 56%) of 52 |
+| Security-Policy | 38% (32% to 44%) of 268 | 44% (32% to 58%) of 52 |
+| CI-Tests | 26% (15% to 43%) of 34 | 0% (0% to 56%) of 3 |
+| Vulnerabilities | 25% (14% to 41%) of 36 | 33% (6% to 79%) of 3 |
+| Dependency-Update-Tool | 6% (2% to 18%) of 36 | 0% (0% to 56%) of 3 |
+| License | 1% (1% to 4%) of 268 | 0% (0% to 7%) of 52 |
+| Binary-Artifacts | 1% (0% to 3%) of 268 | 0% (0% to 7%) of 52 |
+| Contributors | 0% (0% to 10%) of 34 | 0% (0% to 56%) of 3 |
+| Dangerous-Workflow | 0% (0% to 2%) of 235 | 0% (0% to 7%) of 52 |
+| Packaging | 0% (0% to 5%) of 70 | 0% (0% to 32%) of 8 |
 
 ## Question 3: shared weak points
 

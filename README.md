@@ -22,18 +22,18 @@ Data collected 13 Dec 2026.
 
 ## Results
 
-18 of the 40 packages are well scored. The numbers below are about those 18.
+18 of the 40 packages are well scored. The numbers below are about those 18. With only 18 packages every share is wide, so each one has its 95% interval (Wilson) next to it.
 
 | | Package dependencies | Third party actions |
 |---|---|---|
-| Have at least one weak one | 61% | 44% |
-| Have at least one with a known advisory | 0% | 50% |
-| Have at least one with no Scorecard data | 72% | |
-| Use any third party action at all | | 94% |
+| Have at least one weak one | 61% (39% to 80%) | 44% (25% to 66%) |
+| Have at least one with a known advisory | 0% (0% to 18%) | 50% (29% to 71%) |
+| Have at least one with no Scorecard data | 72% (49% to 88%) | |
+| Use any third party action at all | | 94% (74% to 99%) |
 
 What I take from this:
 
-1. **A good score does not stop risk coming in, but this sample cannot say more than that.** 61% of the well scored packages (11 of 18, 95% interval 39% to 80%) depend on at least one weak package, and 44% run at least one weak action in CI. The 18 packages that score below 7 look about the same (72%; 28% of their scored dependencies are weak, against 33% for the well scored ones). The share mostly follows the size of the graph: 22 of the 24 packages with 10 or more dependencies have a weak one, against 3 of the 15 smaller ones, and that is also why all 8 well scored npm packages do and only 3 of 10 PyPI ones.
+1. **A good score does not stop risk coming in, but this sample cannot say more than that.** 61% of the well scored packages (11 of 18) depend on at least one weak package, and 44% run at least one weak action in CI. The 18 packages that score below 7 look about the same (72%; 28% of their scored dependencies are weak, against 33% for the well scored ones). The share mostly follows the size of the graph: 22 of the 24 packages with 10 or more dependencies have a weak one, against 3 of the 15 smaller ones, and that is also why all 8 well scored npm packages do and only 3 of 10 PyPI ones.
 2. **No known advisories in dependencies is expected here.** deps.dev resolves every release with today's newest matching dependencies, so it shows what a fresh install gets, not what people really run. The committed lockfiles tell a very different story (see [What projects really install](#what-projects-really-install)).
 3. **The action advisories need care.** OSV is asked about the action by name, so the 50% counts any advisory ever filed for that action. When the pinned version is checked against each advisory's range, it is 2 of 18 (see [GitHub Actions in GUAC and OSV](#github-actions-in-guac-and-osv)).
 4. **Pinning is not the same as safe.** 755 of 855 `uses:` lines are pinned to a full commit SHA, and 8 (package, action) pairs still pin a weak action. Pinning stops the action from changing under you. It does not make the action itself better maintained.
@@ -41,7 +41,7 @@ What I take from this:
 
 ### Which Scorecard checks fail most often
 
-Among the dependencies of the well scored packages, the checks that score 0 to 4 most often are CII-Best-Practices (96%), Branch-Protection (90%), Fuzzing (79%) and SAST (69%). Many of these dependencies are tiny single purpose packages, where some of these checks fit poorly. The full table is in [results/summary.md](results/summary.md).
+Among the dependencies of the well scored packages, the checks that score 0 to 4 most often are CII-Best-Practices (96%), Branch-Protection (90%), Fuzzing (79%) and SAST (70%). Each repo counts once, even when several packages come from it. Many of these dependencies are tiny single purpose packages, where some of these checks fit poorly. The full table, with intervals, is in [results/summary.md](results/summary.md).
 
 ### Shared weak points
 
@@ -104,13 +104,13 @@ The npm gap has one cause. The maintainer of `get-intrinsic` keeps its `latest` 
 
 ### Missing and old Scorecard data
 
-113 of the 595 dependency repos have no published Scorecard result (131 before the name fixes below). I ran the Scorecard CLI myself on a sample of them, on the 5 repos whose published result looked like it was from 2022, and on 5 recent ones as a control ([results/fresh_scores.md](results/fresh_scores.md)). The sample was drawn before the name fix, so 2 of its 9 "missing" repos (`BridgeAR/safe-stable-stringify`, `ChALkeR/safer-buffer`) do have a published result:
+113 of the 595 dependency repos have no published Scorecard result (131 before the name fixes below). I ran the Scorecard CLI myself on a sample of them, on the 5 repos whose published result looked like it was from 2022, and on 5 recent ones as a control ([results/fresh_scores.md](results/fresh_scores.md)). The sample was drawn with lowercase names, so 2 of its 9 "missing" repos (`BridgeAR/safe-stable-stringify`, `ChALkeR/safer-buffer`) do have a published result under their real spelling:
 
 - **Missing ones are not worse.** Of the 9 missing repos that could be scanned, 2 score below 4, 4 between 4 and 7, and 3 at 7 or more. Among the repos that do have a result, it is 39%, 46% and 16%. 4 of the 9 were created in 2024 or later, and most of the others are small repos with few stars, the kind the weekly Scorecard run tends not to cover. 9 is a small sample, but it does not look like missing data hides a pile of weak packages.
 - **Some "missing" data is a wrong link.** The tenth repo in the sample, `github.com/sponsors/julian`, is a GitHub Sponsors page, not a repo. deps.dev gives it as the source of `rpds-py`, and `github.com/sponsors/gaborbernat` as the source of `virtualenv`. Both packages list the right repo under `Source` on PyPI, but deps.dev took the `Funding` link instead. The same problem is already reported for another package in [deps.dev#220](https://github.com/google/deps.dev/issues/220). `collect.py` now skips Sponsors links, so both packages point to their real repos.
-- **Old results were mostly a name problem, not drift.** An earlier version of this README said the 2022 results moved by up to 3 points when rescanned. For 4 of those 5 repos a current result exists under another spelling of the name, and the fresh scans are within a point of it (for example `microsoft/tslib` gives 5.5 from 2022, `Microsoft/tslib` gives 8.1 from 30 Nov 2026, the fresh scan 8.5). Only `glyph/automat` has nothing newer than 2022. The recent ones moved by 1.1 points at most. Results more than a year old should still be flagged, but first the name has to be right.
+- **Old results were mostly a name problem, not drift.** For 4 of the 5 repos with a 2022 result a current result exists under another spelling of the name, and the fresh scans are within a point of it (for example `microsoft/tslib` gives 5.5 from 2022, `Microsoft/tslib` gives 8.1 from 30 Nov 2026, the fresh scan 8.5). Only `glyph/automat` has nothing newer than 2022. The recent ones moved by 1.1 points at most. Results more than a year old should still be flagged, but first the name has to be right.
 
-**Correction, 14 Dec 2026.** deps.dev gives repo ids in lowercase, and the first collection asked the Scorecard API with them. The API is case sensitive and returns an old result, or none, for the wrong spelling. Other applicants found this before me: ossf/wg-bear#69 fixed it in its own scripts, and ossf/wg-bear#101 checked the whole package to repo link and showed that the spelling in the package's own registry entry fixes every case. `scripts/fix_scorecard_case.py` now asks for each repo as written in lowercase, as deps.dev or the workflow file spells it, as the npm or PyPI entry spells it, and as GitHub names it today, and keeps the newest result; `collect.py` does the same. The registry spelling is what finally gave `Microsoft/tslib` its current result (8.1 from 30 Nov 2026 instead of 5.5 from 2022). The script also skips the GitHub Sponsors links noted above (#101 found the same pattern), so `virtualenv` and `rpds-py` now point to their real repos. Together this took coverage from 882 (72%) to 930 (76%) of dependency edges, and the headline numbers did not change.
+**Repo names.** deps.dev gives repo ids in lowercase, and the Scorecard API is case sensitive: the wrong spelling returns an old result or none. ossf/wg-bear#69 and #101 ran into the same thing, and #101 showed that the spelling in the package's own registry entry finds the right result. `collect.py` asks for each repo in every spelling it has (lowercase, as deps.dev or the workflow file writes it, as the npm or PyPI entry writes it, and as GitHub names it today) and keeps the newest result; `scripts/fix_scorecard_case.py` applies the same lookup to an existing dataset. The registry spelling is what gives `Microsoft/tslib` its current result (8.1 from 30 Nov 2026 instead of 5.5 from 2022). With the Sponsors links skipped as well, 930 of 1,219 dependency edges (76%) have a Scorecard result, against 882 (72%) with lowercase names only. The headline numbers are the same either way.
 
 ### Package to repository link (npm)
 
@@ -143,7 +143,7 @@ The BEAR plan links the data in [GUAC](https://github.com/guacsec/guac). I loade
 GUAC stores the actions and the edges correctly, but it adds nothing to them:
 
 - **No Scorecards or source links.** GUAC gets both from deps.dev, and deps.dev does not cover GitHub Actions. In this study the actions' Scorecards came straight from the Scorecard API by repo.
-- **No advisories, even where they exist.** GUAC asks OSV by package URL (`pkg:github/...`), and for GitHub Actions that query returns nothing, with or without a version, so every action comes out as "no vulnerability". A query by ecosystem, name and version works only when the advisory lists the affected versions: it returns GHSA-5xjx-3w67-w9x9 for `pypa/gh-action-pypi-publish` 1.14.2, but nothing for `tj-actions/changed-files` 40.0.0 or v35, whose advisory GHSA-mcph-m25j-8j63 only gives a range (affected below 41). Asked by name alone, OSV returns the advisories for both. (Corrected 14 Dec 2026: an earlier version of this section said a version query never works for actions.)
+- **No advisories, even where they exist.** GUAC asks OSV by package URL (`pkg:github/...`), and for GitHub Actions that query returns nothing, with or without a version, so every action comes out as "no vulnerability". A query by ecosystem, name and version works only when the advisory lists the affected versions: it returns GHSA-5xjx-3w67-w9x9 for `pypa/gh-action-pypi-publish` 1.14.2, but nothing for `tj-actions/changed-files` 40.0.0 or v35, whose advisory GHSA-mcph-m25j-8j63 only gives a range (affected below 41). Asked by name alone, OSV returns the advisories for both.
 
 So in a GUAC based pipeline, actions would look clean and unscored. They need their own path: Scorecard by repo, and advisory ranges checked by the pipeline.
 
@@ -156,7 +156,7 @@ I did that check here ([results/action_versions.md](results/action_versions.md),
 
 Both are `pypa/gh-action-pypi-publish` below 1.14.3 (GHSA-5xjx-3w67-w9x9, from 30 Oct 2026). Of the 130 third party action uses, 6 SHA pins could not be turned into a tag and 6 refs were not versions, so those were not checked. Syft also takes the version of a SHA pin from the comment next to it, and one of those comments is wrong (see the comment check above), so a check by commit would be safer. Some advisories carry a `GIT` range with commit hashes, which would allow that.
 
-An earlier version of this README said 44% for actions with an advisory by name. The lookup was case sensitive and missed `SonarSource/sonarqube-scan-action`; it is 50%.
+The lookup by name ignores case, because OSV keeps the owner's spelling (`SonarSource/sonarqube-scan-action`) while workflow files often do not.
 
 ## Thoughts on the open design questions
 
@@ -190,7 +190,19 @@ uv run scripts/guac_actions.py      # actions through GUAC, needs Docker
 GITHUB_TOKEN=$(gh auth token) uv run scripts/check_links.py   # npm package to repo links at the published commit
 ```
 
-`data/raw` holds every API answer from the run above, so `analyze.py` gives the same tables without going online.
+`data/raw` holds every API answer from the run above, so the analysis gives the same tables without going online.
+
+### Tests
+
+```sh
+scripts/verify.sh
+```
+
+This runs the unit tests in `tests/`, then rebuilds the main results from `data/raw` and fails if any file differs from the committed one, or if a script had to go online. The same check runs on every push ([.github/workflows/check.yml](.github/workflows/check.yml)). The tests cover the parts a wrong answer would come from:
+
+- the version range check for action pins, against a real OSV advisory and the range-only shape OSV's own query misses (`tests/test_versions.py`)
+- the package to repo link: the registry spelling for `tslib`, Sponsors links skipped for `virtualenv` and `rpds-py`, read from the cached answers with the network turned off (`tests/test_links.py`)
+- the Wilson interval (`tests/test_stats.py`)
 
 ## Layout
 
@@ -202,6 +214,8 @@ GITHUB_TOKEN=$(gh auth token) uv run scripts/check_links.py   # npm package to r
 | `scripts/deeper.py`, `lockfiles.py`, `crosscheck_syft.py`, `fresh_scores.py` | The checks in "Checking the method" |
 | `scripts/action_versions.py`, `guac_actions.py` | The checks in "GitHub Actions in GUAC and OSV" |
 | `scripts/check_links.py` | Checks each npm package to repo link at the commit the release was built from |
-| `scripts/fix_scorecard_case.py` | Redoes the Scorecard lookups with each repo's real name (see the correction under "Missing and old Scorecard data") |
+| `scripts/fix_scorecard_case.py` | Redoes the Scorecard lookups on an existing dataset with each repo's real name (see "Repo names") |
+| `scripts/versions.py`, `stats.py` | Version range check and Wilson interval, shared by the scripts and the tests |
+| `scripts/verify.sh`, `tests/` | Unit tests and the rebuild check |
 | `data/` | The dataset and the cached API answers |
 | `results/` | `summary.md`, per-package numbers, the weak action jobs, and one file per check |

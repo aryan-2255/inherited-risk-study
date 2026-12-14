@@ -17,6 +17,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+from stats import share
+
 ROOT = Path(__file__).resolve().parent.parent
 D = json.loads((ROOT / "data" / "dataset.json").read_text())
 OUT = ROOT / "results"
@@ -98,13 +100,14 @@ with open(OUT / "roots.csv", "w", newline="") as f:
 
 n = len(rows)
 lines.append("## Question 2: do well scored projects inherit risk?\n")
+lines.append("Each cell is the share of the well scored roots, with its 95% Wilson interval.\n")
 lines.append("| | Package dependencies | Workflow actions (third party) |\n|---|---|---|")
-lines.append(f"| Roots with at least one weak one | {pct(sum(r['weak_deps'] > 0 for r in rows), n)} "
-             f"| {pct(sum(r['weak_actions'] > 0 for r in rows), n)} |")
-lines.append(f"| Roots with at least one with a known advisory | {pct(sum(r['vulnerable_deps'] > 0 for r in rows), n)} "
-             f"| {pct(sum(r['actions_with_advisories'] > 0 for r in rows), n)} |")
-lines.append(f"| Roots with at least one with no Scorecard data | {pct(sum(r['unknown_deps'] > 0 for r in rows), n)} | |")
-lines.append(f"| Roots that use any third party action | | {pct(sum(r['third_party_actions'] > 0 for r in rows), n)} |\n")
+lines.append(f"| Roots with at least one weak one | {share(sum(r['weak_deps'] > 0 for r in rows), n)} "
+             f"| {share(sum(r['weak_actions'] > 0 for r in rows), n)} |")
+lines.append(f"| Roots with at least one with a known advisory | {share(sum(r['vulnerable_deps'] > 0 for r in rows), n)} "
+             f"| {share(sum(r['actions_with_advisories'] > 0 for r in rows), n)} |")
+lines.append(f"| Roots with at least one with no Scorecard data | {share(sum(r['unknown_deps'] > 0 for r in rows), n)} | |")
+lines.append(f"| Roots that use any third party action | | {share(sum(r['third_party_actions'] > 0 for r in rows), n)} |\n")
 lines.append("For actions the advisory column counts any advisory ever filed for the action, "
              "not only ones that hit the pinned version. See the pinning section.\n")
 
@@ -124,12 +127,13 @@ def failing(repos):
 pkg_repos = {d["repo"] for r in well for d in r["deps"] if score(d["repo"]) is not None}
 act_repos = {action_repo(a) for r in well for a, _ in r["actions"] if score(action_repo(a)) is not None}
 lines.append("## Question 1: which Scorecard checks fail most often\n")
-lines.append("Share of repos where the check scores 0 to 4, among repos where the check applies.\n")
+lines.append("Share of repos where the check scores 0 to 4, among repos where the check applies, "
+             "with its 95% Wilson interval. Each repo counts once, however many packages come from it.\n")
 lines.append("| Check | Package dependency repos | Action repos |\n|---|---|---|")
 pc, pt = failing(pkg_repos)
 ac, at = failing(act_repos)
 for name in sorted(pt, key=lambda k: (-pc[k] / pt[k] if pt[k] else 0, k)):
-    lines.append(f"| {name} | {pct(pc[name], pt[name])} of {pt[name]} | {pct(ac[name], at[name])} of {at[name]} |")
+    lines.append(f"| {name} | {share(pc[name], pt[name])} of {pt[name]} | {share(ac[name], at[name])} of {at[name]} |")
 lines.append("")
 
 # question 3: shared weak points --------------------------------------------------------
