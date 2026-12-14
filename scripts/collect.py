@@ -81,8 +81,12 @@ def source_repo(system, name, version):
     if not d:
         return None
     for p in d.get("relatedProjects", []):
-        if p.get("relationType") == "SOURCE_REPO" and p["projectKey"]["id"].startswith("github.com/"):
-            return p["projectKey"]["id"].lower()
+        pid = p["projectKey"]["id"]
+        # Some packages list a GitHub Sponsors page first (virtualenv, rpds-py), as
+        # ossf/wg-bear#101 found. That is a funding link, not the source repo.
+        if p.get("relationType") == "SOURCE_REPO" and pid.startswith("github.com/") \
+                and not pid.lower().startswith("github.com/sponsors/"):
+            return pid.lower()
     return None
 
 
@@ -103,6 +107,40 @@ def canonical_repo(repo):
 
 # Repo ids as deps.dev or a workflow file wrote them, before lowercasing.
 ORIGINAL_CASE = {}
+# Repo ids as the package's own registry entry writes them (npm "repository",
+# PyPI project URLs). ossf/wg-bear#101 showed this spelling finds the current
+# Scorecard result in cases GitHub's own name does not (microsoft/tslib).
+REGISTRY_CASE = {}
+
+
+def registry_spellings(system, name):
+    """GitHub repo ids written in the registry entry of a package, with their case kept."""
+    def fetch():
+        if system == "npm":
+            r = S.get(f"https://registry.npmjs.org/{quote(name, safe='@')}", timeout=30)
+            rep = r.json().get("repository") if r.status_code == 200 else None
+            return [rep.get("url") if isinstance(rep, dict) else rep] if rep else []
+        r = S.get(f"https://pypi.org/pypi/{quote(name, safe='')}/json", timeout=30)
+        if r.status_code != 200:
+            return []
+        info = r.json()["info"]
+        return [*(info.get("project_urls") or {}).values(), info.get("home_page")]
+
+    urls = cached("registry", f"{system}/{name}", fetch)["data"] or []
+    out = []
+    for u in urls:
+        m = re.search(r"github\.com[/:]([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)", u or "")
+        if m:
+            out.append(f"github.com/{m.group(1)}/{m.group(2).removesuffix('.git')}")
+    return out
+
+
+def load_registry_case(packages):
+    """packages: (system, name, repo id) tuples. Keep the registry's spelling of each repo."""
+    for system, name, repo in packages:
+        for spelled in registry_spellings(system, name):
+            if repo and spelled.lower() == repo.lower():
+                REGISTRY_CASE.setdefault(repo.lower(), set()).add(spelled)
 
 
 def scorecard(repo):
@@ -110,9 +148,9 @@ def scorecard(repo):
     github.com/microsoft/tslib returns an old 2022 result while
     github.com/Microsoft/tslib returns the current one. The name Scorecard uses is
     not always GitHub's current name either, so ask for every spelling we have
-    (lowercase, as deps.dev or the workflow wrote it, and GitHub's current name)
-    and keep the newest result."""
-    names = {repo, ORIGINAL_CASE.get(repo, repo), canonical_repo(repo)}
+    (lowercase, as deps.dev or the workflow wrote it, as the package registry
+    writes it, and GitHub's current name) and keep the newest result."""
+    names = {repo, ORIGINAL_CASE.get(repo, repo), canonical_repo(repo), *REGISTRY_CASE.get(repo, ())}
     results = [cached("scorecard", n, lambda n=n: get_json(
         f"https://api.securityscorecards.dev/projects/{n}"))["data"] for n in sorted(names)]
     results = [r for r in results if r]

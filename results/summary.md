@@ -8,8 +8,8 @@ Roots: 40 packages, 39 with a GitHub source repo, 18 well scored.
 
 - Dependency edges (root to package version): 1219
 - Mapped to a GitHub repo by deps.dev: 1213 (100%)
-- With a Scorecard result: 929 (76%)
-- Scorecard result dates: oldest 2022-08-15, median 2026-11-30, newest 2026-12-12
+- With a Scorecard result: 930 (76%)
+- Scorecard result dates: oldest 2022-08-15, median 2026-11-30, newest 2026-12-14
 
 ## Question 2: do well scored projects inherit risk?
 
@@ -30,8 +30,8 @@ Share of repos where the check scores 0 to 4, among repos where the check applie
 |---|---|---|
 | CII-Best-Practices | 96% of 268 | 100% of 52 |
 | Branch-Protection | 90% of 187 | 59% of 32 |
-| Fuzzing | 79% of 267 | 100% of 52 |
-| SAST | 70% of 262 | 43% of 49 |
+| Fuzzing | 79% of 268 | 100% of 52 |
+| SAST | 70% of 263 | 43% of 49 |
 | Pinned-Dependencies | 63% of 236 | 58% of 52 |
 | Signed-Releases | 62% of 40 | 0% of 1 |
 | Code-Review | 62% of 266 | 33% of 51 |
@@ -39,8 +39,8 @@ Share of repos where the check scores 0 to 4, among repos where the check applie
 | Maintained | 49% of 268 | 42% of 52 |
 | Security-Policy | 38% of 268 | 44% of 52 |
 | CI-Tests | 26% of 34 | 0% of 3 |
-| Vulnerabilities | 24% of 37 | 33% of 3 |
-| Dependency-Update-Tool | 8% of 37 | 0% of 3 |
+| Vulnerabilities | 25% of 36 | 33% of 3 |
+| Dependency-Update-Tool | 6% of 36 | 0% of 3 |
 | License | 1% of 268 | 0% of 52 |
 | Binary-Artifacts | 1% of 268 | 0% of 52 |
 | Contributors | 0% of 34 | 0% of 3 |

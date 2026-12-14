@@ -4,7 +4,10 @@ deps.dev gives lowercase repo ids, and the first collection asked the Scorecard 
 with them. The API is case sensitive: github.com/microsoft/tslib returns an old
 2022 result while github.com/Microsoft/tslib returns the current one. This keeps
 every other part of the dataset as it was, asks Scorecard for every spelling of
-each repo (see collect.scorecard), and replaces only the Scorecard results. The keys stay lowercase so the joins work.
+each repo, including the registry's spelling (see collect.scorecard), and replaces only the Scorecard results. The keys stay lowercase so the joins work.
+
+It also re-links the few packages whose first deps.dev source link is a GitHub
+Sponsors page instead of the repository (ossf/wg-bear#101).
 
     GITHUB_TOKEN=... uv run scripts/fix_scorecard_case.py
 """
@@ -15,7 +18,7 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from collect import ORIGINAL_CASE, canonical_repo, load_original_case, scorecard  # noqa: E402
+from collect import ORIGINAL_CASE, source_repo, canonical_repo, load_original_case, load_registry_case, scorecard  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 path = ROOT / "data" / "dataset.json"
@@ -25,6 +28,21 @@ for r in D["roots"]:
     for a, _ in r["actions"]:
         spelled = "github.com/" + "/".join(a.split("/")[:2])
         ORIGINAL_CASE.setdefault(spelled.lower(), spelled)
+# Re-link packages whose first deps.dev source link was a GitHub Sponsors page.
+relinked = []
+for r in D["roots"]:
+    for d in r["deps"]:
+        if (d.get("repo") or "").startswith("github.com/sponsors/"):
+            new_repo = source_repo(r["system"], d["name"], d["version"])
+            relinked.append((d["name"], d["repo"], new_repo))
+            d["repo"] = new_repo
+            if new_repo:
+                D["scorecards"].setdefault(new_repo, None)
+D["scorecards"] = {k: v for k, v in D["scorecards"].items() if not k.startswith("github.com/sponsors/")}
+for name, before, after in relinked:
+    print(f"relinked {name}: {before} -> {after}", file=sys.stderr)
+load_registry_case([(r["system"], r["name"], r["repo"]) for r in D["roots"]] +
+                   [(r["system"], d["name"], d.get("repo")) for r in D["roots"] for d in r["deps"]])
 repos = sorted(D["scorecards"])
 with cf.ThreadPoolExecutor(8) as pool:
     real = dict(zip(repos, pool.map(canonical_repo, repos)))
