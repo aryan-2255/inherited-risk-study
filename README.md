@@ -49,7 +49,7 @@ The same few weak packages show up under several well scored projects. The most 
 
 ### What a weak action can reach
 
-13 jobs in the well scored projects run a weak third party action. 5 of those jobs have write permissions, 2 read repository secrets, and 2 have no `permissions` block, so they get the repository's default token permissions. 2 of the jobs with write permissions run on `pull_request_target`, so they also run for pull requests from forks. That is normal for labeling and backport bots and is not a vulnerability by itself, but it is where a compromised action would do the most harm. [results/weak_action_jobs.csv](results/weak_action_jobs.csv) lists the jobs without project names, workflow names or secret names.
+15 jobs in 8 of the well scored projects run a weak third party action. 5 of those jobs have write permissions, 2 read repository secrets, and 2 have no `permissions` block, so they get the repository's default token permissions. 2 of the jobs with write permissions run on `pull_request_target`, so they also run for pull requests from forks. That is normal for labeling and backport bots and is not a vulnerability by itself, but it is where a compromised action would do the most harm. [results/weak_action_jobs.csv](results/weak_action_jobs.csv) lists the jobs without project names, workflow names or secret names.
 
 ### A version comment that does not match its pin
 
@@ -142,8 +142,8 @@ The BEAR plan links the data in [GUAC](https://github.com/guacsec/guac). I loade
 
 GUAC stores the actions and the edges correctly, but it adds nothing to them:
 
-- **No Scorecards or source links.** GUAC gets both from deps.dev, and deps.dev does not cover GitHub Actions. In this study the actions' Scorecards came straight from the Scorecard API by repo.
-- **No advisories, even where they exist.** GUAC asks OSV by package URL (`pkg:github/...`), and for GitHub Actions that query returns nothing, with or without a version, so every action comes out as "no vulnerability". A query by ecosystem, name and version works only when the advisory lists the affected versions: it returns GHSA-5xjx-3w67-w9x9 for `pypa/gh-action-pypi-publish` 1.14.2, but nothing for `tj-actions/changed-files` 40.0.0 or v35, whose advisory GHSA-mcph-m25j-8j63 only gives a range (affected below 41). Asked by name alone, OSV returns the advisories for both.
+- **No Scorecards or source links.** GUAC gets both from deps.dev, and deps.dev has no package entries for GitHub Actions (a package lookup for `actions/checkout` returns 404, although the repo itself has a project entry). In this study the actions' Scorecards came straight from the Scorecard API by repo.
+- **No advisories, even where they exist.** GUAC asks OSV by package URL (`pkg:github/...`), and for GitHub Actions that query returns nothing, with or without a version, so every action comes out as "no vulnerability". A query by ecosystem, name and version works only when the advisory lists the affected versions: it returns GHSA-5xjx-3w67-w9x9 for `pypa/gh-action-pypi-publish` 1.14.2, but nothing for `tj-actions/changed-files` 40.0.0 or v35, whose advisory GHSA-mcph-m25j-8j63 only gives a range (affected below 41). Asked by name alone, OSV returns the advisories for both. Both limits are known on the OSV side: there is no package URL converter for GitHub Actions ([google/osv.dev#3155](https://github.com/google/osv.dev/issues/3155)), and versions of an action are not matched against ECOSYSTEM ranges ([google/osv.dev#2308](https://github.com/google/osv.dev/issues/2308), open since 2024). What this study adds is what they mean for a GUAC based pipeline.
 
 So in a GUAC based pipeline, actions would look clean and unscored. They need their own path: Scorecard by repo, and advisory ranges checked by the pipeline.
 
@@ -154,7 +154,21 @@ I did that check here ([results/action_versions.md](results/action_versions.md),
 | Use a third party action with any advisory, by name | 9 of 18 |
 | Pin a version that is inside an advisory's range | 2 of 18 |
 
-Both are `pypa/gh-action-pypi-publish` below 1.14.3 (GHSA-5xjx-3w67-w9x9, from 30 Oct 2026). Of the 130 third party action uses, 6 SHA pins could not be turned into a tag and 6 refs were not versions, so those were not checked. Syft also takes the version of a SHA pin from the comment next to it, and one of those comments is wrong (see the comment check above), so a check by commit would be safer. Some advisories carry a `GIT` range with commit hashes, which would allow that.
+Both are `pypa/gh-action-pypi-publish` below 1.14.3 (GHSA-5xjx-3w67-w9x9, from 30 Oct 2026). Of the 130 third party action uses, 6 SHA pins could not be turned into a tag and 6 refs were not versions, so those were not checked.
+
+### Asking OSV by commit
+
+Since September 2026 OSV adds `GIT` ranges to GitHub Actions advisories ([google/osv.dev#6013](https://github.com/google/osv.dev/issues/6013)), so it can also be asked by the commit a pin runs. That avoids both the version matching problem and the version comment Syft trusts. `scripts/action_commits.py` asks OSV for the commit of every distinct third party `uses:` value in the well scored roots, using the SHA where the line pins one and the tag's commit from `git ls-remote` where it does not ([results/action_commits.md](results/action_commits.md)):
+
+| | Count |
+|---|---|
+| Distinct third party `uses:` values | 126 |
+| Checked by the pinned SHA | 108 |
+| Checked by the tag's commit | 17 |
+| Not checked (a branch, `main`) | 1 |
+| Roots with a pinned commit OSV reports as affected | 2 of 18 |
+
+The two methods agree: the same 2 roots, the same advisory. The commit check covers 125 of 126 pins, against 118 of 130 for the version check, and needs no version parsing. A commit match still depends on the advisory having a `GIT` range, so for a real pipeline I would run both and report any difference.
 
 The lookup by name ignores case, because OSV keeps the owner's spelling (`SonarSource/sonarqube-scan-action`) while workflow files often do not.
 
@@ -162,7 +176,7 @@ The lookup by name ignores case, because OSV keeps the owner's spelling (`SonarS
 
 - **Thresholds**: 7 and 4 are a starting point, and `analyze.py` takes them as arguments. The test above shows the package answer barely moves but the action answer swings from 6% to 94%, so I would report actions with a range of thresholds, not one number.
 - **Missing data**: a dependency with no Scorecard result is counted separately, not as weak or safe. The fresh scans suggest the missing ones look like the rest, so leaving them out probably does not bias the answer much. Two fixes are worth making first: refresh results older than a year, and check that a source repo is really a repo before treating it as missing.
-- **Dependency depth**: indirect dependencies are weak twice as often as direct ones (33% vs 14%), so stopping at the first level would undercount. Depth should be reported, not cut off.
+- **Dependency depth**: indirect dependencies are weak twice as often as direct ones (34% vs 15%), so stopping at the first level would undercount. Depth should be reported, not cut off.
 - **Sampling**: 40 well known packages is not a random sample. A next step is to sample by OpenSSF Criticality Score.
 - **Reporting without shaming**: the tables name repositories because all of this data is already public. A low Scorecard score is not a judgment of the people maintaining a package, and many low scores come from checks that do not fit very small packages. A real report should lead with patterns and keep named lists in the appendix.
 
@@ -186,6 +200,7 @@ uv run scripts/lockfiles.py         # committed lockfiles, needs osv-scanner
 uv run scripts/crosscheck_syft.py   # deps.dev against a real install, needs npm
 GITHUB_AUTH_TOKEN=$(gh auth token) uv run scripts/fresh_scores.py   # needs the scorecard CLI
 uv run scripts/action_versions.py   # pinned action versions against advisory ranges
+uv run scripts/action_commits.py    # pinned action commits against OSV, needs git
 uv run scripts/guac_actions.py      # actions through GUAC, needs Docker
 GITHUB_TOKEN=$(gh auth token) uv run scripts/check_links.py   # npm package to repo links at the published commit
 ```
@@ -212,7 +227,7 @@ This runs the unit tests in `tests/`, then rebuilds the main results from `data/
 | `scripts/collect.py` | Collects dependencies, Scorecard, OSV and workflow data |
 | `scripts/analyze.py` | Turns the dataset into the main tables |
 | `scripts/deeper.py`, `lockfiles.py`, `crosscheck_syft.py`, `fresh_scores.py` | The checks in "Checking the method" |
-| `scripts/action_versions.py`, `guac_actions.py` | The checks in "GitHub Actions in GUAC and OSV" |
+| `scripts/action_versions.py`, `action_commits.py`, `guac_actions.py` | The checks in "GitHub Actions in GUAC and OSV" |
 | `scripts/check_links.py` | Checks each npm package to repo link at the commit the release was built from |
 | `scripts/fix_scorecard_case.py` | Redoes the Scorecard lookups on an existing dataset with each repo's real name (see "Repo names") |
 | `scripts/versions.py`, `stats.py` | Version range check and Wilson interval, shared by the scripts and the tests |

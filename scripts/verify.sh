@@ -8,6 +8,7 @@ uv run python -m unittest discover -s tests -t .
 uv run scripts/analyze.py 7 4 > /dev/null
 uv run scripts/deeper.py > /dev/null
 uv run scripts/action_versions.py > /dev/null
+uv run scripts/action_commits.py > /dev/null
 uv run scripts/check_links.py > /dev/null
 if [ -n "$(git status --porcelain results data)" ]; then
     git status --short results data
